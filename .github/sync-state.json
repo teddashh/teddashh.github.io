@@ -17,11 +17,15 @@
     "kit/render_hub.py": "e9b0a6a9f10634de13e6aadd9b3fc7c9df2edac569de813e29908109fa124dd4",
     "kit/render_profile.py": "07c95dc024ba83956676c55b5f82f24bb69baae752b8980597440cb690219c76",
     "kit/shoot.py": "3feabc599812a63635f285b9c98fc12ffd987503a7a740ae766a197609a4f70b",
-    "kit/test_e2e.py": "e4469fa6aefb2b47a0c776c2285bdde0b547ec0747b01a66a456f57db9d7b8e9",
+    "kit/test_e2e.py": "6cf6e94a804bf0c27f98cef4397f0dbea226f53d730204611bb92df355741065",
+    "kit/test_e2e_integration.py": "2991a6c717b3f5504f0fb9c6cdb296041f6158086fa0d9ae37676f9b368e69c3",
     "kit/test_html.py": "0fb5bce1fd1fa4bbb9e91141bfb24f08640eff6e9b6a1f838a1a6d49390851c2",
     "kit/test_hub_hosts.py": "360a30291b8a9d6dbd43750f289c796595cb91714aca3c067d34d76d8a938c67",
-    "kit/test_render_profile.py": "ae774174b7b4388cc487f46cf9237925dae065f1babf9614db61f78c08b43262",
-    "kit/test_security.py": "241c4c1916101902e7fa14117ed5d8e13908557d9697a85a3166f99134fcd9b9",
+    "kit/test_integration_workflows.py": "fdc1f90d2aded14be0b4e776b6e68dcd2ae73a88d13d31325e9508229146034e",
+    "kit/test_more_integration.py": "ef33140f7ec5480cd674bb90a449ceed2870626bc09e97eccfa574ec58d59293",
+    "kit/test_render.py": "1b250b144548a1e26722769468414d02740a26c83078eca0a9ebda91a6762bc6",
+    "kit/test_render_profile.py": "c1d24982afc76b4ac025961cd8b6faa4b9c1f9cf68f7d4bb9fb5a1f94f663562",
+    "kit/test_security.py": "0eb1ca3e142962f4f97fd9d8c09ca14d34cd3ce694e9ffdda9845b72649af1c5",
     "kit/zh_breaks.py": "999c29c00b660052625aa1f0ade726a10d27f66779d1404bc8f3adbe3a10e961",
     "site/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "site/404.html": "1946a9f9cf0b9ce8479cbfd2b89b448872a02ffc2e1b67b912564103ee119532",
@@ -82,6 +86,6 @@
     "site/tiles/zhan-dou-tuo-luo.svg": "463d5dbdda302faad3a310259e30efc0cc414477a4b8c1de411a79f5e80b513e",
     "site/zhan-dou-tuo-luo/index.html": "1a3aacb2581d8e48510f2d3a56d1af19fc9687ecef5ce4e49428f76af49c0453"
   },
-  "sha": "53f02e8d080767db3c0d1588e9788add9bbf7a63",
+  "sha": "4457e9709e07094034183e3236b48c4378b64303",
   "source": "TED-H-com/ted-h-com.github.io"
 }
