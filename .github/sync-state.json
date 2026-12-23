@@ -3,7 +3,7 @@
     "LICENSE": "ddd96a10df7e5ede86d09fae10969a9d92581d069de367f076ff110643ff97fa",
     "README.md": "46ee0bc7c842c0931e0dc9e4d53b26c978d70ad24a33b7d01a57aba0562d3162",
     "README.zh-TW.md": "85e47a48472d77eb81f6e101d39a0c383646e57135e43166d97ffbced635ed98",
-    "hub.json": "cd584400c3da726deafb6a476304edd45de70f41edd8d51143a18dfb418f866d",
+    "hub.json": "78833bf30d5b35dcfedf0b9ea06a8767db3f574626989fd92e813992c2eaf989",
     "kit/README.md": "74e6adbc39e152218a084f80b8d08100ea69a7aa8938e81e976f9c280742167e",
     "kit/app.js": "1367700e7ff7c2c8a4abd9c19e114b396921082961921c2b4621c0b64d759e85",
     "kit/base.css": "9facdc0973b973e6310fcd5f53795a6f3b79ea8832bc9b58daeaf5ae382e618b",
@@ -47,7 +47,7 @@
     "site/flow.css": "02f8250748b41b3de151688cd16e8294a4d18b503f8d2d6ec8aec5b43643d6ef",
     "site/flow.js": "02b9124d649899cbd5435e6e6cc1db73f4cf974db78ef2e7ca8f8ab3dc141c0c",
     "site/idn-homograph-example/index.html": "4c460b18f4f41d4194892bb9544e446e818a3a741614e74cb7fc9988b1c85158",
-    "site/index.html": "46062855ac9924eb1475dd9b2aa77eb52f88f6ceecd0ab27098ff03403184b34",
+    "site/index.html": "1f4b950f2b36c3e23b574568194f37130d078ee1b61340c848d1faddc58b85f2",
     "site/lang.js": "a3ac695065e7c7f8dee969abbcaf170313581e02eeab3457e658975f90c03147",
     "site/logo.svg": "d5b31a9c4a5449d3c75d1d9bae046a7dae7a31ded5cca959dc8a0f3a35e52bf7",
     "site/mcp-memory-server/index.html": "b805b2c07ccd73beaf836003c0f8930809087c74bf26ad483a83921a68c3ccaf",
@@ -86,6 +86,6 @@
     "site/tiles/zhan-dou-tuo-luo.svg": "463d5dbdda302faad3a310259e30efc0cc414477a4b8c1de411a79f5e80b513e",
     "site/zhan-dou-tuo-luo/index.html": "1a3aacb2581d8e48510f2d3a56d1af19fc9687ecef5ce4e49428f76af49c0453"
   },
-  "sha": "4457e9709e07094034183e3236b48c4378b64303",
+  "sha": "2e5e56414508035c3e4bf410ced73a24a3885ac3",
   "source": "TED-H-com/ted-h-com.github.io"
 }
