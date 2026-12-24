@@ -60,7 +60,7 @@
           },
           "body": {
             "en": "Our team built a manufacturing execution system called EUMS. We used IDAQ devices to capture production data from more than 100 packaging and filling machines and store it in SQL Server. A shift supervisor could check machine activity while a run was in progress. The system also generated a daily overall equipment effectiveness (OEE) report, replacing manual production reporting.",
-            "zh": "團隊開發了製造執行系統 EUMS，用 IDAQ 資料擷取裝置，把 100 多台包裝機與充填機的生產紀錄即時寫入 SQL Server。當班主管可以查看機台運轉情況，隔天開會則能用系統自動產出的設備綜合效率（OEE）日報檢討前一天的生產表現。原本靠人員填寫的生產報表，改由機台紀錄直接彙整。"
+            "zh": "團隊開發了製造執行系統 EUMS，用 IDAQ 資料擷取裝置，把 100 多台包裝機與充填機的生產紀錄即時寫入 SQL Server。當班主管能即時查看機台運轉情況，也能依照系統自動產出的設備綜合效率（OEE）日報檢討生產表現。原本靠人員填寫的生產報表，改由機台紀錄直接彙整。"
           },
           "links": []
         },
@@ -70,8 +70,8 @@
             "zh": "不同廠別的用料與製程，怎麼寫進 ERP？"
           },
           "body": {
-            "en": "As IT Manager, I led the technical design of our Microsoft Dynamics NAV reimplementation. I worked with the project manager and industrial engineer on how the system should represent each plant’s materials and production steps. We set up site-specific bills of materials and routings, material requirements planning, and lot tracking. We also integrated Magento and Amazon orders and migrated the accounting history.",
-            "zh": "擔任資訊經理時，我主導 Microsoft Dynamics NAV 重新導入的技術設計。我和專案經理、工業工程師一起梳理各廠的用料與加工順序，讓系統能依廠別管理物料清單和製程路線，再據此規劃物料需求、追蹤批號。團隊也把 Magento 和 Amazon 訂單接進 ERP，並完成歷史帳務資料移轉。"
+            "en": "As IT Manager, I led the technical design of our Microsoft Dynamics NAV reimplementation. I mapped each plant’s materials and production steps with our project manager, who was also an industrial engineer. We set up site-specific bills of materials and routings, material requirements planning, and lot tracking. We also integrated Magento and Amazon orders and migrated the accounting history.",
+            "zh": "擔任資訊經理時，我主導 Microsoft Dynamics NAV 重新導入的技術設計。我和具工業工程背景的專案經理一起梳理各廠的用料與加工順序，讓系統能依廠別管理物料清單和製程路線，再據此規劃物料需求、追蹤批號。團隊也把 Magento 和 Amazon 訂單接進 ERP，並完成歷史帳務資料移轉。"
           },
           "links": []
         },
@@ -92,8 +92,8 @@
             "zh": "決定經營會議該看哪些數字"
           },
           "body": {
-            "en": "I led the Domo rollout for finance, operations, sales, HR, marketing, and production. We used SQL and data pipelines to combine records from Dynamics NAV, Salesforce, and internal databases. The team delivered more than 100 dashboards and KPI cards across those departments. In monthly and quarterly reviews, executives could examine downtime and yield alongside on-time delivery, inventory turnover, and gross margin. I also coached an intern on how to translate a manufacturing process into a useful measure.",
-            "zh": "我主導六個部門導入 Domo，涵蓋財務、營運、業務、人資、行銷與生產。團隊用 SQL 整理 Dynamics NAV、Salesforce 和內部資料庫的紀錄，依各部門用途製作合計 100 多份儀表板與指標卡。到了月會、季會，主管可以把停機時間和良率，與準時交貨率、存貨週轉率及毛利率放在一起檢視。我也帶過實習生，從理解製程開始，練習把一道工序轉成可用的績效指標。"
+            "en": "I led the Domo rollout for finance, operations, sales, HR, marketing, and production. We used SQL and data pipelines to combine records from Dynamics NAV, Salesforce, and internal databases. The team delivered more than 100 dashboards and KPI cards across those departments. In monthly and quarterly reviews, executives could examine downtime and yield alongside on-time delivery, inventory turnover, and gross margin. The reports also supported due diligence. I coached an intern on translating a manufacturing process into a performance measure.",
+            "zh": "我主導六個部門導入 Domo，涵蓋財務、營運、業務、人資、行銷與生產。團隊用 SQL 整理 Dynamics NAV、Salesforce 和內部資料庫的紀錄，依各部門用途製作合計 100 多份儀表板與指標卡。到了月會、季會，主管可以把停機時間和良率，與準時交貨率、存貨週轉率及毛利率放在一起檢視。這套報表後來也用於企業盡職調查。我還帶過實習生，先看懂製程，再練習為一道工序設計績效指標。"
           },
           "links": []
         }
@@ -268,7 +268,7 @@
           },
           "body": {
             "en": "For my M.S. in Computer Information Systems at Florida Institute of Technology (2009 to 2010), I built a browser toolbar that handled queries across YouTube, ESPN, and Google. I proposed routing unanswered requests to a person. Today I approach a related question from the reader’s side. In the AI-Sister desktop preview, readers can open the record behind an individual sentence and decide whether the evidence supports the answer.",
-            "zh": "在佛羅里達理工學院攻讀電腦資訊系統碩士期間（2009 至 2010 年），我的畢業專題實作了一個能查詢 YouTube、ESPN 和 Google 的瀏覽器工具列。對於程式答不出來的問題，我另外提出轉交人員處理的構想。多年後，我在 AI-Sister 桌面預覽版裡處理了另一個問題。讀者要怎麼驗證答案？使用者可以逐句打開引用的原始紀錄，自行判斷回答是否有根據。"
+            "zh": "在佛羅里達理工學院攻讀電腦資訊系統碩士期間（2009 至 2010 年），我的畢業專題實作了一個能查詢 YouTube、ESPN 和 Google 的瀏覽器工具列。對於程式答不出來的問題，我另外提出轉交人員處理的構想。現在開發 AI-Sister 桌面預覽版時，我把重點放在讀者如何查證答案。讀者可以逐句打開引用的原始紀錄，核對上下文是否支持該句的說法。"
           },
           "links": [
             "AI-Sister"

@@ -9,7 +9,7 @@
     "kit/base.css": "9facdc0973b973e6310fcd5f53795a6f3b79ea8832bc9b58daeaf5ae382e618b",
     "kit/case_pages.py": "72c03af2c06d44b7981fc8004092ec6302964a09aa282717d35d671f3244c630",
     "kit/cases.json": "3eac45b1f31de5a7f6bbafac8f39d592741eef17872557df3e6e48fcda1a598e",
-    "kit/experience.json": "a200dbf5849ef58c6ee99dd7be38054b9df3abf93e31668287450c4a76f0db69",
+    "kit/experience.json": "7b921f29abdba2873589f5c0381b056a548e5a5b014d9581a3091e37302028a3",
     "kit/experience.py": "177ffa8199e644c0c08ded4700ea10005b86d0aa07cf3e7bae8de31fa0e53f0e",
     "kit/flow-demo.html": "e642a5383193cf62347769e41449cac01b0767cee2ac64607a8eeca54b538878",
     "kit/flow.css": "02f8250748b41b3de151688cd16e8294a4d18b503f8d2d6ec8aec5b43643d6ef",
@@ -82,7 +82,7 @@
     "site/cases/zhan-dou-tuo-luo/index.html": "7d891d032fc30e6d2b7ef3876d387f049db1205f793ad7f65c1231b929e224fe",
     "site/claude-idea-review-skill/index.html": "7057556464f2dca997e169b5005686106790b8a6e7631af0250b131dbe8e10e6",
     "site/clawd-lobster/index.html": "8f5a03e1bd104cd246503f9a47cef554aebf62fd89714b91447a351028657178",
-    "site/experience/index.html": "d6efafc29a34928292ee02b476f51e43b86445f114f58b2d5be6de92d4c29184",
+    "site/experience/index.html": "bf7ab241d275f8b200915ec6d5d3c8a5e118281c66426fb9f763eb1419f1a722",
     "site/favicon.svg": "2b71f3e317764b7064dd814639b81dcd0248945be86965b90eb747fcc34d4d4a",
     "site/flow.css": "02f8250748b41b3de151688cd16e8294a4d18b503f8d2d6ec8aec5b43643d6ef",
     "site/flow.js": "02b9124d649899cbd5435e6e6cc1db73f4cf974db78ef2e7ca8f8ab3dc141c0c",
@@ -132,6 +132,6 @@
     "site/tiles/zhan-dou-tuo-luo.svg": "463d5dbdda302faad3a310259e30efc0cc414477a4b8c1de411a79f5e80b513e",
     "site/zhan-dou-tuo-luo/index.html": "1a3aacb2581d8e48510f2d3a56d1af19fc9687ecef5ce4e49428f76af49c0453"
   },
-  "sha": "ab89cb37335ce7beb98e791969f4646a34fae2b0",
+  "sha": "17fc4c795f177727694c78871eae3689bcfa89c9",
   "source": "TED-H-com/ted-h-com.github.io"
 }
