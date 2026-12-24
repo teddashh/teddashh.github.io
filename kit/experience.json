@@ -8,19 +8,19 @@
     "zh": "製造資訊、企業資安與 AI 應用"
   },
   "lead": {
-    "en": "I was the first dedicated IT employee at Diamond Wipes, supporting two manufacturing plants. Over nine years, my work grew from handling support calls and implementing warehouse barcodes to deciding which performance measures the board would review each month.",
-    "zh": "在 Diamond Wipes，我是兩座工廠的第一位專職資訊人員。九年裡，從同事的報修電話、倉庫的儲位條碼，到董事會每月檢視的績效指標，都曾是我負責的工作。"
+    "en": "In 2003 I built a website to sell musical instruments. I took the product photos and set up payments. More than a decade later, working across three manufacturing plants, I had a harder question to answer. Could we deliver what we had sold, on the date we had promised?",
+    "zh": "2003 年，我架了一個賣樂器的網站，自己拍商品照、設計下單和付款流程。十多年後，我在三座工廠之間規劃企業系統，得回答更難的問題。接下這張訂單後，哪座廠有料、有產能，能在答應客戶的那天交貨？"
   },
   "intro": {
-    "en": "When we reimplemented our ERP system, we preserved ledger entries back to 2007 so finance could trace individual transactions. In our analytics program we narrowed more than 500 candidate indicators to fewer than 100. Those decisions still shape my work in cybersecurity and independent AI development. A decision maker needs to see what matters and be able to trace a result back to the record behind it.",
-    "zh": "重新導入 ERP 時，我和團隊保留了 2007 年以來的總帳明細，讓財務同仁能查到每一筆舊帳。規劃經營分析時，反而得從 500 多項候選指標中篩選出不到 100 項。這兩件事至今仍影響我做跨廠資安和開發 AI 軟體的方式。負責決策的人得先看見重點，有疑問時也要找得到原始紀錄。"
+    "en": "I led the technical design of our ERP and worked with six departments to choose the measures executives would use to judge performance. Today I manage cybersecurity work across manufacturing sites and develop AI software independently. When an assistant recommends an action, I want the person making the decision to be able to check the source, understand the permissions and verify the result.",
+    "zh": "我負責 ERP 的技術架構，和六個部門挑出經營團隊用來檢視績效的指標。現在我負責跨廠資安，工作之餘也自己開發 AI 軟體。如果助理建議放行一筆作業，我希望負責的人可以查到它依據哪一筆紀錄、誰有權核准，以及執行後的結果。"
   },
   "sections": [
     {
       "id": "manufacturing",
       "era": {
-        "en": "2010 to 2019",
-        "zh": "2010 至 2019"
+        "en": "July 2010 – December 2019",
+        "zh": "2010 年 7 月至 2019 年 12 月"
       },
       "title": {
         "en": "Diamond Wipes International",
@@ -34,8 +34,8 @@
         {
           "id": "specialist",
           "title": {
-            "en": "July 2010 · Information Technology Specialist",
-            "zh": "2010 年 7 月 · 資訊專員"
+            "en": "July 2010 – July 2015 · IT Supervisor / Specialist",
+            "zh": "2010 年 7 月至 2015 年 7 月 · 資訊專員、資訊督導"
           },
           "body": {
             "en": "Before joining Diamond Wipes, I worked in a warehouse. When I took the company’s first dedicated IT position, I supported about 100 office users at two plants. Alongside day-to-day support, I worked with employees and suppliers to establish IT policies and set up the network domain, user accounts, email, plant-wide Wi-Fi, badge access, phones and time clocks.",
@@ -46,36 +46,40 @@
         {
           "id": "supervisor",
           "title": {
-            "en": "Information Technology Supervisor · A third plant",
-            "zh": "資訊督導 · 從兩座廠擴至三座廠"
+            "en": "Building a team to support a third plant",
+            "zh": "從一個人的資訊部門到支援三座工廠"
           },
           "body": {
-            "en": "As the company grew from two plants to three and from 100 to 150 users, I supervised four IT staff and began attending management meetings. I reviewed costs, allocated work and managed software licenses. We documented assets, training and operating procedures, and I introduced Lean practices and 5S to our department.",
-            "zh": "公司從兩座廠擴至三座廠，支援人數也從 100 人增至 150 人。我帶領四名資訊同仁，開始參加管理會議，負責分派工作、檢視預算和管理軟體授權。我們把設備、教育訓練和標準作業程序的紀錄整理起來，也把我學過的精實管理和 5S 帶進資訊部門。"
+            "en": "I became IT supervisor in January 2014. As the company grew from two plants to three and from 100 to 150 users, I supervised four IT staff and began attending management meetings. I reviewed costs, allocated work and managed software licenses. We documented assets, training and operating procedures, and I introduced Lean practices and 5S to our department.",
+            "zh": "公司從兩座廠擴至三座廠，支援人數也從 100 人增至 150 人。2014 年 1 月升任資訊督導後，我帶領四名資訊同仁，開始參加管理會議，負責分派工作、檢視預算和管理軟體授權。我們把設備、教育訓練和標準作業程序的紀錄整理起來，也把我學過的精實管理和 5S 帶進資訊部門。"
           },
           "links": []
         },
         {
           "id": "manager",
           "title": {
-            "en": "2015 · Information Technology & System Manager",
-            "zh": "2015 年 · 資訊與系統經理"
+            "en": "July 2015 – December 2017 · Manager - IT/IS",
+            "zh": "2015 年 7 月至 2017 年 12 月 · 資訊與系統經理"
           },
           "body": {
-            "en": "As IT and systems manager, I had to account for the decisions behind a production plan. Which plant would make the order? Were the materials available? Which lots were on hold? I led the ERP architecture work. Our scope included scheduling over 100 machines across three plants, handling prepayments and blanket orders, and carrying sales transactions through invoicing.",
-            "zh": "接手企業系統後，我得從訂單回頭檢查生產條件。哪一座廠能排得出產能？原料夠不夠？哪些批號還不能出貨？我負責 ERP 重新導入的技術架構，規劃三座廠、100 多台機器的生產排程，並和專案經理、外部顧問一起梳理從預收款、分批叫貨到開立發票的流程。"
+            "en": "As IT and systems manager, I had to account for the decisions behind a production plan. Which plant would make the order? Were the materials available? Which lots were on hold? I led the ERP architecture work. We designed the system to support scheduling for more than 100 machines across three plants. I worked with our project manager and consultants to map prepayments, blanket orders, individual releases and invoicing.",
+            "zh": "接手企業系統後，我得從訂單回頭檢查生產條件。哪一座廠能排得出產能？原料夠不夠？哪些批號還不能出貨？我負責 ERP 重新導入的技術架構，讓系統支援三座工廠、100 多台機器的生產排程，並和專案經理、外部顧問一起梳理從預付款項、框架訂單與分批叫貨到開立發票的流程。"
           },
-          "links": []
+          "links": [],
+          "detail": {
+            "en": "I worked with managers to decide which changes belonged in Salesforce, Dynamics NAV or Domo. An order, for instance, could first appear in a sales forecast, then become a production requirement and finally count toward on-time delivery. Within IT, I made service reliability, staff development and performance reviews part of how we ran the team.",
+            "zh": "同一張訂單，在業務預測裡是商機，進到工廠成了排程需求，出貨以後才算得出是否準時。我和各部門主管一起判斷，哪些工作在 Salesforce 完成，哪些由 Dynamics NAV 處理，到了 Domo 又該看哪個指標。帶領資訊團隊時，我也把服務品質、同仁的學習和績效檢討納入日常管理。"
+          }
         },
         {
           "id": "leadership",
           "title": {
-            "en": "December 2017 · Director of Organizational Development / Information Technology",
-            "zh": "2017 年 12 月 · 組織發展與資訊技術主管"
+            "en": "December 2017 – December 2019 · Director - IT & Organization Development",
+            "zh": "2017 年 12 月至 2019 年 12 月 · 組織發展與資訊技術主管"
           },
           "body": {
-            "en": "I set priorities across departments and established performance measures for monthly board meetings. My responsibilities also included overseeing the marketing team, three brand websites and brand strategy. I evaluated changes by following the work from one department to the next. I sent proposals back for discussion when the time saved by one group would create duplicate work for another.",
-            "zh": "我負責跨部門專案排序，建立每月董事會檢視的績效指標，也督導行銷團隊，管理三個品牌網站與品牌經營策略。對我來說，主管要判斷一個提案能不能改善整個流程。有的需求雖然能替一個部門省事，卻讓另一個部門得重做一遍，我會請提案人重新討論。"
+            "en": "I advised the owners and executive team on technology investments and organizational development. I set priorities across ERP, CRM, business intelligence and e-commerce, established measures for monthly board reviews and oversaw the marketing team and three brand websites. If a proposal saved one department time by asking another to repeat the work, I brought the teams back together to reconsider the process.",
+            "zh": "我向業主和經營團隊提出資訊投資與組織發展建議，決定 ERP、CRM、商業智慧和電商專案的優先順序，建立董事會每月檢視的績效指標，也負責行銷團隊與三個品牌網站的經營策略。遇到一個部門省了工、另一個部門卻要重做一次的提案，我會請雙方一起重新檢視流程。"
           },
           "links": [],
           "detail": {
@@ -135,8 +139,8 @@
           },
           "links": [],
           "detail": {
-            "en": "We trained marketing staff to run campaigns using Pardot lead scoring and Engagement Studio. Customer service linked Gmail correspondence to complaint cases in Service Cloud and tracked corrective and preventive actions (CAPA). On the floor, operators recorded quality checks on tablets. A live dashboard gave supervisors and engineers a machine-by-machine view of production.",
-            "zh": "行銷團隊學會自行運用 Pardot 的潛在客戶評分和 Engagement Studio 安排後續聯繫。客服在 Service Cloud 開立客訴案件，由 Gmail 留存往來郵件，並追蹤矯正與預防措施（CAPA）。產線人員在平板填寫品管表單，主管與工程師則從即時看板查看各台機器的運作情形。"
+            "en": "We trained marketing staff to run campaigns using Pardot lead scoring and Engagement Studio. Customer service linked Gmail correspondence to complaint cases in Service Cloud and tracked corrective and preventive actions (CAPA). On the floor, operators recorded quality checks on tablets. A live dashboard gave supervisors and engineers a machine-by-machine view of production. Custom objects and applications let departments track their shared projects in Salesforce.",
+            "zh": "行銷團隊學會自行運用 Pardot 的潛在客戶評分和 Engagement Studio 安排後續聯繫。客服在 Service Cloud 開立客訴案件，由 Gmail 留存往來郵件，並追蹤矯正與預防措施（CAPA）。產線人員在平板填寫品管表單，主管與工程師則從即時看板查看各台機器的運作情形。我們也用自訂物件與應用程式，把跨部門專案的處理進度留在同一套系統裡。"
           },
           "period": {
             "en": "March 2014 to June 2018",
@@ -155,8 +159,8 @@
           },
           "links": [],
           "detail": {
-            "en": "Crews could see live machine status and alerts. Automated daily reports on overall equipment effectiveness (OEE) replaced manual production reporting. Supervisors could compare current runs with historical records. The system supported access controls for users working across multiple plants.",
-            "zh": "當班人員可以查看機台狀態與警示。到了每日檢討，系統自動產出設備綜合效率（OEE）報表，取代原先的人工報工，主管也能調閱歷史資料，比較不同時段的運轉表現。系統支援多廠使用，依人員權限決定可查閱及操作的範圍。"
+            "en": "Crews could monitor machine status and receive alerts. Automatic daily reports on overall equipment effectiveness (OEE) replaced manual reporting and gave supervisors historical runs to compare. The system supported automatic starts and stops, remote firmware updates and roles across plants. Its interfaces allowed integration with planning, ERP and shop floor systems.",
+            "zh": "當班人員可以即時查看機台狀態和警示。系統自動產生設備綜合效率（OEE）日報，取代人工報工，主管也能回查不同時段的運轉表現。EUMS 支援自動啟停、遠端韌體更新和跨廠權限管理，並保留與 ERP、進階規劃與排程（APS）、現場控制系統（SFC）整合的能力。"
           },
           "period": {
             "en": "July 2012 to July 2016",
@@ -170,8 +174,8 @@
             "zh": "新廠從弱電佈線到第一筆出貨"
           },
           "body": {
-            "en": "I led IT planning and implementation for a new plant, from low-voltage wiring and testing to the systems employees needed to enter the building, clock in, sign in and ship orders. The team deployed more than 100 workstations, over 100 IP phones and more than 100 cameras, along with 12 physical and four virtual servers. We integrated badge access and timekeeping.",
-            "zh": "公司籌建新廠，我帶隊規劃網路與系統架構，負責範圍從弱電佈線和測試，一直到員工能進廠、打卡、登入系統和出貨。團隊部署超過 100 台工作站、上百支 IP 電話和上百台攝影機，建置 12 台實體伺服器與 4 台虛擬伺服器，整合門禁與考勤。"
+            "en": "I led IT planning and implementation for a new plant, from low-voltage wiring and testing to the systems employees needed to enter the building, clock in, sign in and ship orders. The team deployed more than 100 workstations, over 100 IP phones and more than 100 cameras, along with 12 physical and four virtual servers. We installed 15+ network switches, set up badge access at 10+ entrances and integrated timekeeping.",
+            "zh": "公司籌建新廠，我帶隊規劃網路與系統架構，負責範圍從弱電佈線和測試，一直到員工能進廠、打卡、登入系統和出貨。團隊部署超過 100 台工作站、上百支 IP 電話和上百台攝影機，建置 12 台實體伺服器與 4 台虛擬伺服器，另設置 15 台以上的網路交換器、10 處以上的刷卡門禁，並整合考勤系統。"
           },
           "links": [],
           "detail": {
@@ -220,18 +224,30 @@
     {
       "id": "operations",
       "era": {
-        "en": "2015 and 2019 onward",
-        "zh": "2015 年、2019 年起"
+        "en": "2015 · 2019–2021",
+        "zh": "2015 年、2019 至 2021 年"
       },
       "title": {
-        "en": "Food service and international trade",
-        "zh": "餐飲營運與國際貿易"
+        "en": "Consulting and business operations",
+        "zh": "企業顧問與營運實務"
       },
       "role": {
-        "en": "Restaurant operations, followed by Wagyu trading, sales and consulting at Grand Union Inc.",
-        "zh": "餐飲業的接單與出餐流程，後來在聯大國際參與和牛貿易、團購和業務顧問工作。"
+        "en": "At OHANATMR I advised small businesses on technology. In separate roles in food service and international trade, I made decisions about orders, costs and delivery.",
+        "zh": "我在 OHANATMR 協助中小企業規劃資訊系統。另有餐飲和國際貿易經驗，自己也曾負責接單、成本和交期。"
       },
       "items": [
+        {
+          "id": "ohana",
+          "title": {
+            "en": "December 2019 – September 2021 · Co-Founder / Senior Consultant, OHANATMR",
+            "zh": "2019 年 12 月至 2021 年 9 月 · OHANATMR 共同創辦人暨資深顧問"
+          },
+          "body": {
+            "en": "I co-founded OHANATMR in Castro Valley, California, and worked remotely with small and midsize businesses during the pandemic. I advised owners on IT strategy and cybersecurity, helped clients move services to the cloud securely and delivered ERP and CRM implementations. Part of that work was deciding with each client how to change the underlying business process as the new system came into use.",
+            "zh": "我在加州 Castro Valley 共同創辦 OHANATMR。疫情期間，我以遠距方式協助中小企業經營者規劃資訊投資與資安，執行雲端移轉，並在導入 ERP 與 CRM 時和客戶一起重新安排作業流程，讓員工能在新的工作環境中繼續服務客戶。"
+          },
+          "links": []
+        },
         {
           "id": "point-of-sale",
           "title": {
@@ -246,7 +262,7 @@
         },
         {
           "title": {
-            "en": "Grand Union Inc. · When to stop taking orders",
+            "en": "Grand Union Inc. · Why close an offer while orders are still coming in?",
             "zh": "聯大國際 · 訂單還在進來，為什麼要提早收單？"
           },
           "body": {
@@ -265,49 +281,113 @@
     {
       "id": "security",
       "era": {
-        "en": "Joined August 2021",
-        "zh": "2021 年 8 月到職"
+        "en": "August 2021 – Present",
+        "zh": "2021 年 8 月至今"
       },
       "title": {
         "en": "Enterprise IT and cybersecurity",
         "zh": "企業資訊與跨廠資安"
       },
       "role": {
-        "en": "Manufacturing · Enterprise IT, then Assistant Manager, Cybersecurity",
-        "zh": "製造業 · 先負責企業資訊系統，現任資安副理"
+        "en": "I returned to manufacturing to work on enterprise IT. As Assistant Manager, Cybersecurity, I now coordinate incident reviews across sites and assess how people and applications get access to company data.",
+        "zh": "回到製造業後，我先負責企業資訊系統。現任資安副理，協調跨廠事件調查，也審查使用者與應用程式存取企業資料的權限。"
       },
       "items": [
         {
           "id": "enterprise-it",
           "title": {
-            "en": "Enterprise applications and security operations",
-            "zh": "從企業系統維運到資安營運"
+            "en": "From a gap assessment to daily security operations",
+            "zh": "從資安差距分析到每天的事件研判"
           },
           "body": {
-            "en": "I returned to manufacturing in August 2021 to work on business applications and cloud services. My responsibilities included IBM i application deployments and planning a phased move to cloud telephony. During my first month, I helped assess gaps in security controls and evaluated how to review event records from different systems together.",
-            "zh": "2021 年 8 月回到製造業，我先支援企業應用與雲端服務，包括 IBM i 業務系統部署，以及企業電話分階段移往雲端的規劃。到職第一個月就參與資安差距分析，整理現有措施和待改善項目，也評估如何把分散在不同系統的事件紀錄放在一起檢視。"
+            "en": "In September 2021 I wrote an assessment of gaps in our security controls. I evaluated security information and event management (SIEM) services. In 2022 I helped prepare the implementation recommendation, and our team began bringing logs from different systems together. I checked whether the events we expected to see were reaching the system.",
+            "zh": "2021 年 9 月，我撰寫資安差距分析，接著評估安全資訊與事件管理（SIEM）服務。2022 年我參與撰寫導入建議，團隊開始集中收集各系統的日誌。我負責核對預期收到的紀錄實際有沒有進來，這決定了分析人員日後能不能還原事件。"
           },
           "links": [],
           "detail": {
-            "en": "I helped establish a daily security report so analysts could compare account activity, device records and timing when selecting events for follow-up. I also worked with colleagues to introduce mobile device management and multifactor authentication.",
-            "zh": "後來我協助建立資安日報。分析人員得從一天的活動中挑出需要繼續追查的事件，報表要能讓人對照帳號、裝置和操作時間。我也和團隊一起導入行動裝置管理與多因素驗證。"
+            "en": "By 2023 we were reviewing alerts and daily reports. A sign-in record can establish when someone used an account. To work out what happened next, I compare that record with device activity and coordinate follow-up with local teams. I also worked with the security operations center (SOC) to review monitoring coverage.",
+            "zh": "到了 2023 年，告警檢視和每日報表已經成為例行工作。一筆登入紀錄能說明帳號何時被使用。要還原接下來發生的事，我得把裝置活動放回同一條時間線，和各廠同仁協調後續查核。我也和資安監控中心（SOC）檢討監控範圍。"
           }
         },
         {
+          "id": "intune",
           "title": {
-            "en": "Reviewing permissions across sites",
-            "zh": "從使用者的工作回推授權範圍"
+            "en": "Who should be enrolled in Microsoft Intune?",
+            "zh": "哪些人和裝置應該納入 Intune 管理？"
           },
           "body": {
-            "en": "Today I review incidents across sites and assess application permissions in Microsoft Entra ID. A request can make perfect business sense and still grant more access than the task requires. I compare the user’s task with the data the application could read or change, then identify who has authority to approve that access. That distinction between a legitimate request and its scope also informs my work on AI governance.",
-            "zh": "現在我負責跨廠資安事件研判，也審查 Microsoft Entra ID 的應用程式授權。使用者確實有工作需求，程式要求的權限卻可能超出需要。我會先釐清使用者要完成哪件事，再逐項核對程式能讀取、修改哪些資料，以及誰有權核准。後來設計 AI 工具的權限管理時，我也沿用這個做法。"
+            "en": "I helped plan mobile device management in 2021 and organized Microsoft Intune workshops and policy reviews in 2022. After rollout, I compared enrollment records with the people we expected to manage. I worked with colleagues to resolve mismatches, review reports and organize user training.",
+            "zh": "2021 年，我參與行動裝置管理規劃。隔年召集 Microsoft Intune 工作會議，和同事一起檢討管理政策。導入後，我比對應納管名單和實際註冊紀錄，請相關單位逐項釐清差異，並持續檢查報表、安排使用者訓練。"
           },
           "links": [],
-          "id": "identity",
           "detail": {
-            "en": "I work with local identity, endpoint and support teams to reconstruct what happened across sites and coordinate follow-up. When comparing collaboration platforms, I explain to management which access decisions each site could make and which would be handled centrally.",
-            "zh": "跨廠事件發生時，我和各地負責身分、端點與使用者支援的同事一起還原操作順序，分派後續查核工作。評估跨廠協作平台時，我也會把各方案的管理責任列出來，讓主管看清楚哪些授權由各廠管理、哪些需要集中處理。"
+            "en": "We also introduced Conditional Access and multifactor authentication (MFA). In February 2023 I reported the results of our policy testing. Those checks answered a separate question from enrollment. Under what conditions should a person be able to sign in?",
+            "zh": "我也和團隊推動條件式存取（Conditional Access）與多因素驗證（MFA），在 2023 年 2 月彙報政策測試結果。裝置納管後，還要確認使用者在什麼條件下可以登入。"
           }
+        },
+        {
+          "id": "awareness",
+          "title": {
+            "en": "What happens after a security course launches?",
+            "zh": "資安課程推出之後，怎麼追蹤？"
+          },
+          "body": {
+            "en": "I helped write employee reporting guidance and launch a new security awareness course in 2024. In 2025 I set out how our team would track training for new hires, schedule quarterly courses and phishing simulations, send reminders and retain the results. A course record shows who finished. A simulation gives us a separate way to examine how people respond.",
+            "zh": "我參與撰寫員工通報指引，2024 年和團隊推出新的資安意識課程。2025 年，我訂出新進人員受訓追蹤方式，交代每季課程與模擬釣魚演練的安排、提醒和結果歸檔。完課紀錄能確認誰上過課，演練則讓我們觀察實際遇到可疑郵件時的反應。"
+          },
+          "links": []
+        },
+        {
+          "id": "sharepoint",
+          "title": {
+            "en": "Office 365 migration and a SharePoint Online field evaluation",
+            "zh": "Office 365 移轉與 SharePoint Online 使用評估"
+          },
+          "body": {
+            "en": "My enterprise IT work included Office 365 migration planning and user support, IBM i application deployments and a separate cloud telephony project in 2023. During the SharePoint Online migration, I worked with departments on site design and access, created sites and set up groups.",
+            "zh": "企業資訊工作涵蓋 Office 365 移轉規劃與使用者支援、IBM i 應用程式部署，以及2023 年另一項雲端電話移轉計畫。推動 SharePoint Online 移轉時，我和部門討論網站架構與使用者權限，建立網站、設定群組。"
+          },
+          "links": [],
+          "detail": {
+            "en": "In 2025 a colleague and I trained a department on SharePoint Online. Once the team had used it for day-to-day work, I wrote an evaluation for management. I identified tasks the platform handled well and others for which we should consider a different tool.",
+            "zh": "2025 年，我和同事為一個部門辦理 SharePoint Online 訓練。等到部門真的用它工作，我才把評估寫成報告，交代哪些工作適合留在這個平台、哪些值得另選工具。"
+          }
+        },
+        {
+          "id": "cross-plant",
+          "title": {
+            "en": "How should plants share Microsoft 365 services?",
+            "zh": "各廠怎麼共用 Microsoft 365？"
+          },
+          "body": {
+            "en": "People in different plants need to work on the same documents, even when different teams administer their accounts. In 2026 I gathered questions from the sites and convened reviews of cross-tenant collaboration options. I compared what each choice meant for identity synchronization, local administration and ongoing support so executives could weigh the trade-offs.",
+            "zh": "各廠的帳號可能由不同團隊管理，同事卻需要一起編修同一份文件。2026 年，我彙整各單位的回覆和問題，召集跨租戶協作方案討論，逐一比較各種做法對身分同步、各廠管理權責與後續支援的影響，供經營團隊決策。"
+          },
+          "links": []
+        },
+        {
+          "id": "teams",
+          "title": {
+            "en": "Microsoft Teams migration · Revising the course after the pilot",
+            "zh": "Microsoft Teams 移轉 · 用試辦結果修訂教材"
+          },
+          "body": {
+            "en": "I helped coordinate contact data checks, internal testing and a pilot for the Teams rollout. I prepared the training materials and recorded a demonstration. After the pilot, I compared the recording with the written steps and revised the materials using feedback from participants. I organized sessions for managers and staff as the rollout reached each department.",
+            "zh": "我協調聯絡資料核對、資訊部門內部測試與 Teams 試辦，製作教材並錄下操作示範。試辦後，我對照錄影逐步檢查講義，依參與者的回饋修訂內容，再配合各部門推廣時程，安排主管與一般使用者的訓練。"
+          },
+          "links": []
+        },
+        {
+          "id": "identity",
+          "title": {
+            "en": "What can an application do on someone’s behalf?",
+            "zh": "應用程式能代表使用者做什麼？"
+          },
+          "body": {
+            "en": "When reviewing a Microsoft Entra ID permission request, I start with the user’s task. I compare it with everything the application would be able to read or change and identify who can approve that scope. I use the same approach when I design my own AI tools. People need to see which information an assistant can receive before they authorize it.",
+            "zh": "審查 Microsoft Entra ID 的授權申請時，我先釐清使用者想完成的工作，逐項核對應用程式能讀取、修改的資料，再確認誰可以核准這個範圍。自己開發 AI 工具時，我也把這個判斷留給使用者。按下同意之前，他得看得出助理將收到哪些資料。"
+          },
+          "links": []
         }
       ]
     },
@@ -322,8 +402,8 @@
         "zh": "獨立開發與開源協作"
       },
       "role": {
-        "en": "Selected work in AI governance and enterprise software",
-        "zh": "AI 治理與企業軟體開發"
+        "en": "These are my independent projects and open-source contributions. Three design problems recur in them. Who can authorize an action? How do we know it worked? What can a second reviewer check?",
+        "zh": "這些是我在工作之外開發與協作的專案。我反覆研究三個問題。誰可以授權？怎麼確認執行結果？另一位審查者能從哪些紀錄複核？"
       },
       "items": [
         {
@@ -368,13 +448,17 @@
             "zh": "Training System · 換一張工單，還能做出正確判斷嗎？"
           },
           "body": {
-            "en": "I designed a simulated handoff around an order for 120 units and a cart holding 108. Learners check the batch records and decide what the next shift can release. The exam presents a different order with holds and rework. The system records SCORM course completion separately from the exam score so supervisors can distinguish participation from performance.",
-            "zh": "我設計了一個模擬交班案例。工單寫著 120 件，推車上只有 108 件。學員得查批號、判斷哪些貨能放行。考試時改用另一張工單，加上暫停放行與重工的情況。系統分開記錄 SCORM 課程完成狀態和考試成績，讓主管看得出學員有沒有把規則用在新情境中。"
+            "en": "I designed a simulated handoff around an order for 120 units and a cart holding 108. Learners check the batch records and decide what the next shift can release. The exam presents a different order with holds and rework. The system records SCORM 2004 course completion separately from the exam score so supervisors can distinguish participation from performance.",
+            "zh": "我設計了一個模擬交班案例。工單寫著 120 件，推車上只有 108 件。學員得查批號、判斷哪些貨能放行。考試時改用另一張工單，加上暫停放行與重工的情況。系統分開記錄 SCORM 2004 課程完成狀態和考試成績，讓主管看得出學員有沒有把規則用在新情境中。"
           },
           "links": [
             "Training-System"
           ],
-          "id": "training"
+          "id": "training",
+          "detail": {
+            "en": "I wanted to test whether learners could apply a rule to a new situation. Keeping the rule and changing the order gives an instructor a way to distinguish recall of the demonstration from judgment on a new case.",
+            "zh": "我想測的是學員能不能把判斷原則用到新的情境。保留放行規則，換掉工單和批次條件，講師才能進一步分辨學員是記得示範的答案，還是會自己判斷。"
+          }
         },
         {
           "id": "review",

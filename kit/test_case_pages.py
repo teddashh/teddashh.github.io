@@ -30,7 +30,11 @@ class CasePageTests(unittest.TestCase):
                     self.assertEqual(1, career.count(f'<section id="{anchor}">'))
                     self.assertIn(f'href="#{anchor}"', career)
                 self.assertIn('組織發展與資訊技術主管', career)
-                self.assertIn('Director of Organizational Development', career)
+                self.assertIn('Director - IT &amp; Organization Development', career)
+                for anchor in ('ohana', 'enterprise-it', 'intune', 'awareness', 'sharepoint', 'cross-plant', 'teams', 'identity'):
+                    self.assertEqual(1, career.count(f'<section id="{anchor}">'))
+                for term in ('OHANATMR', 'SIEM', 'Microsoft Intune', 'Conditional Access', 'Office 365', 'SharePoint Online', 'Microsoft Teams'):
+                    self.assertGreaterEqual(career.count(term), 2)
                 for lang, code in (('en', 'en'), ('zh-TW', 'zh')):
                     self.assertIn('href="/experience/?lang=' + lang + '"', index)
                     self.assertEqual(3, index.count(f'class="lang-{code} pick"'))
