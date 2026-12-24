@@ -30,6 +30,20 @@ class TestRenderUnit(unittest.TestCase):
         self.assertEqual(R.inline('Hello World'), 'Hello World')
         self.assertEqual(R.inline('Hello <code>Code</code>'), 'Hello <code class="nowrap">Code</code>')
 
+    def test_no_tags_still_escapes_text(self):
+        self.assertEqual(R.inline('A & "B" > C'), 'A &amp; &quot;B&quot; &gt; C')
+
+    def test_walkers_keep_document_order(self):
+        pair = {"en": "one", "zh": "一"}
+        data = {"title": pair, "items": [{"en": "two"}, {"zh": "三"}]}
+        self.assertEqual(list(R.walk_strings(data)), [
+            ("$.title.en", "one"), ("$.title.zh", "一"),
+            ("$.items[0].en", "two"), ("$.items[1].zh", "三"),
+        ])
+        self.assertEqual(list(R.walk_bilingual(data)), [
+            ("$.title", pair), ("$.items[0]", {"en": "two"}), ("$.items[1]", {"zh": "三"}),
+        ])
+
     def test_attr(self):
         self.assertEqual(R.attr('Hello "World"'), 'Hello &quot;World&quot;')
 

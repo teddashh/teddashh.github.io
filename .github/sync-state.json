@@ -1,8 +1,8 @@
 {
   "files": {
     "LICENSE": "ddd96a10df7e5ede86d09fae10969a9d92581d069de367f076ff110643ff97fa",
-    "README.md": "46ee0bc7c842c0931e0dc9e4d53b26c978d70ad24a33b7d01a57aba0562d3162",
-    "README.zh-TW.md": "85e47a48472d77eb81f6e101d39a0c383646e57135e43166d97ffbced635ed98",
+    "README.md": "9523740d163538e9f6895954d5a24119ef1766a6fb714007acc885adbd053e14",
+    "README.zh-TW.md": "87ed4d7dd045fb240dccae6c12da169a5a60a0e96625071e3bc14e652f7e2647",
     "hub.json": "bc4df0c2719128aad9ffc658c6365c1d15b57b9bb4f07b35a3a4901b8c75cf59",
     "kit/README.md": "74e6adbc39e152218a084f80b8d08100ea69a7aa8938e81e976f9c280742167e",
     "kit/app.js": "1367700e7ff7c2c8a4abd9c19e114b396921082961921c2b4621c0b64d759e85",
@@ -13,8 +13,8 @@
     "kit/flow.test.js": "51d7d3a11bcf309e3f8a410713cb62a007e8471c69c47a49075c9271f76f2736",
     "kit/hub.css": "b5bd143a3c7305bef987360be51216c00695ef233f31e9fcdb8f2779b6e3441c",
     "kit/lang.js": "a3ac695065e7c7f8dee969abbcaf170313581e02eeab3457e658975f90c03147",
-    "kit/render.py": "ee93183ab3fec4d2ef9f1e8353c9a114a9143f277e7b6e098db6ccc991b9d206",
-    "kit/render_hub.py": "e9b0a6a9f10634de13e6aadd9b3fc7c9df2edac569de813e29908109fa124dd4",
+    "kit/render.py": "8c759f6357f4a00a1695d230bef15d4d02ae8fb904960f5593d058c54a8f56f1",
+    "kit/render_hub.py": "e5e36831093a5c8933df61b9f42dbaab3e39abe0eea00e84d8937b164f9c15e7",
     "kit/render_profile.py": "07c95dc024ba83956676c55b5f82f24bb69baae752b8980597440cb690219c76",
     "kit/shoot.py": "3feabc599812a63635f285b9c98fc12ffd987503a7a740ae766a197609a4f70b",
     "kit/test_e2e.py": "6cf6e94a804bf0c27f98cef4397f0dbea226f53d730204611bb92df355741065",
@@ -23,7 +23,9 @@
     "kit/test_hub_hosts.py": "360a30291b8a9d6dbd43750f289c796595cb91714aca3c067d34d76d8a938c67",
     "kit/test_integration_workflows.py": "fdc1f90d2aded14be0b4e776b6e68dcd2ae73a88d13d31325e9508229146034e",
     "kit/test_more_integration.py": "ef33140f7ec5480cd674bb90a449ceed2870626bc09e97eccfa574ec58d59293",
-    "kit/test_render.py": "1b250b144548a1e26722769468414d02740a26c83078eca0a9ebda91a6762bc6",
+    "kit/test_perf.py": "c72f013822ddab223c16c39a620dd8657353a461f12849ebf78460ff48eefa0e",
+    "kit/test_performance.py": "fedf091db12bbb82135fc95d892698df5d5ebde14ff663e79173e1a20d89c4e1",
+    "kit/test_render.py": "9a222c752a36e8f18b7df4b2054a9a184553912dc4f5ec6349e4f6021daf939a",
     "kit/test_render_profile.py": "c1d24982afc76b4ac025961cd8b6faa4b9c1f9cf68f7d4bb9fb5a1f94f663562",
     "kit/test_security.py": "0eb1ca3e142962f4f97fd9d8c09ca14d34cd3ce694e9ffdda9845b72649af1c5",
     "kit/zh_breaks.py": "999c29c00b660052625aa1f0ade726a10d27f66779d1404bc8f3adbe3a10e961",
@@ -47,7 +49,7 @@
     "site/flow.css": "02f8250748b41b3de151688cd16e8294a4d18b503f8d2d6ec8aec5b43643d6ef",
     "site/flow.js": "02b9124d649899cbd5435e6e6cc1db73f4cf974db78ef2e7ca8f8ab3dc141c0c",
     "site/idn-homograph-example/index.html": "4c460b18f4f41d4194892bb9544e446e818a3a741614e74cb7fc9988b1c85158",
-    "site/index.html": "dd2ebe4819030477590d36d809ee9457f8f1698b5548680e28f78cc5251fc512",
+    "site/index.html": "e039f4f29f3a8987b6075971c6e0fda6a5e22012597732c225f7f2e3163d5c35",
     "site/lang.js": "a3ac695065e7c7f8dee969abbcaf170313581e02eeab3457e658975f90c03147",
     "site/logo.svg": "d5b31a9c4a5449d3c75d1d9bae046a7dae7a31ded5cca959dc8a0f3a35e52bf7",
     "site/mcp-memory-server/index.html": "b805b2c07ccd73beaf836003c0f8930809087c74bf26ad483a83921a68c3ccaf",
@@ -86,6 +88,6 @@
     "site/tiles/zhan-dou-tuo-luo.svg": "463d5dbdda302faad3a310259e30efc0cc414477a4b8c1de411a79f5e80b513e",
     "site/zhan-dou-tuo-luo/index.html": "1a3aacb2581d8e48510f2d3a56d1af19fc9687ecef5ce4e49428f76af49c0453"
   },
-  "sha": "458e0b2aee9170652e3eb41bc000f92ec73dab68",
+  "sha": "7eba6f16f84bc2df64bef45dfbaf781c98a4ceeb",
   "source": "TED-H-com/ted-h-com.github.io"
 }

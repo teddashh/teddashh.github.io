@@ -138,17 +138,21 @@ class PageError(Exception):
 # ----------------------------------------------------------------------------
 
 def walk_strings(node, path="$"):
-    if isinstance(node, str):
-        yield path, node
-    elif isinstance(node, dict):
-        for key, value in node.items():
-            yield from walk_strings(value, f"{path}.{key}")
-    elif isinstance(node, list):
-        for index, value in enumerate(node):
-            yield from walk_strings(value, f"{path}[{index}]")
+    stack = [(node, path)]
+    while stack:
+        curr_node, curr_path = stack.pop()
+        if isinstance(curr_node, str):
+            yield curr_path, curr_node
+        elif isinstance(curr_node, dict):
+            for key, value in reversed(curr_node.items()):
+                stack.append((value, f"{curr_path}.{key}"))
+        elif isinstance(curr_node, list):
+            for index in reversed(range(len(curr_node))):
+                stack.append((curr_node[index], f"{curr_path}[{index}]"))
 
 
 def validate(page: dict) -> list[str]:
+    """Validates the schema and values in page.json against kit rules."""
     problems: list[str] = []
     for path, text in walk_strings(page):
         for char, name in BANNED_DASHES.items():
@@ -204,16 +208,19 @@ def validate(page: dict) -> list[str]:
 
 
 def walk_bilingual(node, path="$"):
-    if isinstance(node, dict):
-        if set(node) <= {"en", "zh"} and (set(node) & {"en", "zh"}):
-            if all(isinstance(value, str) for value in node.values()):
-                yield path, node
-                return
-        for key, value in node.items():
-            yield from walk_bilingual(value, f"{path}.{key}")
-    elif isinstance(node, list):
-        for index, value in enumerate(node):
-            yield from walk_bilingual(value, f"{path}[{index}]")
+    stack = [(node, path)]
+    while stack:
+        curr_node, curr_path = stack.pop()
+        if isinstance(curr_node, dict):
+            if set(curr_node) <= {"en", "zh"} and (set(curr_node) & {"en", "zh"}):
+                if all(isinstance(value, str) for value in curr_node.values()):
+                    yield curr_path, curr_node
+                    continue
+            for key, value in reversed(curr_node.items()):
+                stack.append((value, f"{curr_path}.{key}"))
+        elif isinstance(curr_node, list):
+            for index in reversed(range(len(curr_node))):
+                stack.append((curr_node[index], f"{curr_path}[{index}]"))
 
 
 def _index(value) -> bool:
@@ -377,6 +384,8 @@ def validate_flows(page: dict) -> list[str]:
 def inline(text: str) -> str:
     """Escape text but keep a tiny inline subset: em, strong, code, br, a[href]."""
     out = html.escape(text, quote=True)
+    if "<" not in text:
+        return out
     out = INLINE_TAG.sub(lambda m: f"<{m.group(1)}{m.group(2)}>", out)
     # a short command or name in running text stays on one line ("claude --resume")
     out = SHORT_CODE.sub(lambda m: f'<code class="nowrap">{m.group(1)}</code>'
@@ -697,6 +706,7 @@ def place_flows(parts: list, page: dict) -> list:
 
 
 def render_page(page: dict, assets: dict) -> str:
+    """Generates the HTML string for a bilingual project page based on page.json data."""
     pal = palette_of(page)
     repo = page["repo"]
     slug = page["slug"]
@@ -1078,6 +1088,7 @@ def collect_assets(page: dict, repo_dir: Path) -> dict:
 
 
 def main(argv: list[str]) -> int:
+    """CLI entrypoint for rendering a project page."""
     if len(argv) < 2:
         print(__doc__)
         return 2
