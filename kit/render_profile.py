@@ -91,13 +91,13 @@ def status_badge(label: str, status: str) -> str:
 def section_svg(title: str, subtitle: str = "") -> str:
     """Local, GitHub-compatible section art matching the profile hero palette."""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 104" role="img" aria-label="{html.escape(title, quote=True)}">
-<rect width="1000" height="104" rx="12" fill="#0A66C2"/>
-<path d="M12 0h976a12 12 0 0 1 12 12H0A12 12 0 0 1 12 0Z" fill="#366586"/>
+<rect width="1000" height="104" rx="12" fill="#0A2342"/>
+<path d="M12 0h976a12 12 0 0 1 12 12H0A12 12 0 0 1 12 0Z" fill="#B22234"/>
 <rect x="0" y="12" width="1000" height="3" fill="#FFFFFF"/>
-<rect x="24" y="34" width="5" height="43" rx="2" fill="#B2CCDE"/>
+<rect x="24" y="34" width="5" height="43" rx="2" fill="#39D353"/>
 <text x="47" y="52" fill="#FFFFFF" font-family="system-ui,Segoe UI,sans-serif" font-size="26" font-weight="700">{html.escape(title)}</text>
-<text x="47" y="80" fill="#FFFFFF" font-family="system-ui,Segoe UI,sans-serif" font-size="16">{html.escape(subtitle)}</text>
-<circle cx="958" cy="52" r="7" fill="#B2CCDE"/><path d="M926 79h42" stroke="#58A6FF" stroke-width="3"/>
+<text x="47" y="80" fill="#A6B8CE" font-family="system-ui,Segoe UI,sans-serif" font-size="16">{html.escape(subtitle)}</text>
+<circle cx="958" cy="52" r="7" fill="#39D353"/><path d="M926 79h42" stroke="#58A6FF" stroke-width="3"/>
 </svg>\n"""
 
 
@@ -129,7 +129,7 @@ def row(project: dict, lang: str) -> str:
     source = f"{GH}/{H.project_repo(project)}"
     return f"""  <tr>
     <td valign="top"><strong><a href="{page}">{name}</a></strong><br><sub>{chip}</sub></td>
-    <td>{R.inline(project["line"][lang])}<br><sub>{R.inline(project["stack"])} · <a href="{source}">{t["source"]}</a></sub></td>
+    <td>{R.inline(project["line"][lang])}<br><sub><a href="{source}">{t["source"]}</a></sub></td>
   </tr>"""
 
 

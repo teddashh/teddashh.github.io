@@ -22,6 +22,13 @@ class CasePageTests(unittest.TestCase):
                 site = root / 'site'
                 index = (site / 'index.html').read_text()
                 sitemap = (site / 'sitemap.xml').read_text()
+                career = (site / 'experience' / 'index.html').read_text()
+                self.assertIn(f'https://{owner}.github.io/experience/', sitemap)
+                self.assertIn(f'href="https://{owner}.github.io/experience/"', career)
+                self.assertEqual(5, career.count('<article id="'))
+                for lang, code in (('en', 'en'), ('zh-TW', 'zh')):
+                    self.assertIn('href="/experience/?lang=' + lang + '"', index)
+                    self.assertEqual(3, index.count(f'class="lang-{code} pick"'))
                 for p in projects:
                     slug = p['slug']
                     study = (site / 'cases' / slug / 'index.html').read_text()

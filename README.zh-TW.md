@@ -4,7 +4,9 @@
 
 共 29 篇雙語案例，包含 28 個公開專案和一個 FreeTWAI 協作案例。最後核對日期為 2026 年 12 月 24 日。
 
-每篇案例的問題、設計取捨、成果與限制存放於 `kit/cases.json`。六個精選專案的任務流程、技術流程和來源見 `kit/workflows.json`。
+[職涯與代表案例](https://teddashh.github.io/experience/?lang=zh-TW) 收錄製造資訊、跨廠資安、獨立開發和早期研究經歷。首頁精選 Control AI Chat、AI-Intune 和 Training System。
+
+每篇案例的問題、設計取捨、成果與限制存放於 `kit/cases.json`。其中六個專案的任務流程、技術流程和來源見 `kit/workflows.json`。
 
 **網站：** https://ted-h-com.github.io/?lang=zh-TW · **個人鏡像：** https://teddashh.github.io/?lang=zh-TW
 

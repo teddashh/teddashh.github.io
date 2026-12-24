@@ -1,44 +1,44 @@
 {
   "name": "Ted Huang",
   "mark": "TH",
-  "palette": "blue",
+  "palette": "lime",
   "verified": "2026-12-24",
   "title": {
-    "en": "Project portfolio",
-    "zh": "專案作品集"
+    "en": "Enterprise systems and AI projects",
+    "zh": "企業系統與 AI 作品"
   },
   "description": {
-    "en": "Ted Huang’s {count} public projects in manufacturing IT, cybersecurity, and applied AI, including his contributions to FreeTWAI.",
-    "zh": "Ted Huang 的 {count} 個公開專案，涵蓋製造業資訊系統、資安、AI 應用與自由工坊協作。"
+    "en": "Ted Huang’s work in manufacturing IT, cybersecurity and AI governance. Read his career history and explore {count} software and community projects.",
+    "zh": "Ted Huang 的製造資訊、企業資安與 AI 治理經歷，以及 {count} 個公開作品與協作案例。"
   },
   "hero": {
     "eyebrow": {
-      "en": "Ted Huang",
-      "zh": "Ted Huang"
+      "en": "Ted Huang · Portfolio",
+      "zh": "Ted Huang · 個人作品集"
     },
     "headline": {
-      "en": "Enterprise IT, manufacturing systems, and applied AI",
-      "zh": "企業資訊、製造系統與 AI 應用"
+      "en": "From factory systems to <em>AI governance.</em>",
+      "zh": "從製造系統到<br><em>AI 治理</em>"
     },
     "lede": {
-      "en": "I build software for teams that train employees, manage company devices, and review AI decisions. These {count} projects include my work with the FreeTWAI community.",
-      "zh": "我開發的系統協助團隊安排員工訓練、管理公司設備，也讓使用者查核 AI 的判斷。這裡收錄 {count} 個專案，包含我在自由工坊參與的協作。"
+      "en": "I led the technical design of a manufacturing ERP and helped turn machine records into daily production reports. Today I work in cybersecurity and build tools that let people check what an AI agent read, changed, or sent.",
+      "zh": "我曾主導製造業 ERP 的技術設計，也和團隊把機台紀錄做成每天的生產報表。現在我負責跨廠資安，開發的 AI 工具讓人能查清楚代理程式讀了什麼、改了什麼、送出了什麼。"
     },
     "primary": {
-      "href": "#security",
+      "href": {
+        "en": "/experience/?lang=en",
+        "zh": "/experience/?lang=zh-TW"
+      },
       "label": {
-        "en": "Browse projects",
-        "zh": "瀏覽專案"
+        "en": "Read my career story",
+        "zh": "閱讀完整經歷"
       }
     },
     "secondary": {
-      "href": {
-        "en": "https://www.ted-h.com/",
-        "zh": "https://www.ted-h.com/zh_TW"
-      },
+      "href": "#selected",
       "label": {
-        "en": "Work history",
-        "zh": "工作經歷"
+        "en": "Selected work",
+        "zh": "代表作品"
       }
     }
   },
@@ -51,24 +51,24 @@
         "zh": "企業 IT"
       },
       "title": {
-        "en": "Enterprise systems and cybersecurity",
-        "zh": "企業系統與資訊安全"
+        "en": "Manufacturing and IT operations",
+        "zh": "製造與企業資訊"
       },
       "title_short": {
         "en": "Enterprise IT",
         "zh": "企業 IT"
       },
       "summary": {
-        "en": "Training, support, and security",
-        "zh": "訓練、服務台與資安"
+        "en": "Training, service management, and cybersecurity",
+        "zh": "訓練、服務管理與資安"
       },
       "intro": {
-        "en": "Training records, asset histories, and security reports answer different questions about the same workplace.",
-        "zh": "從訓練紀錄、設備履歷到資安報告，分別查核人員、設備和系統狀態。"
+        "en": "I started out taking support calls and later led IT implementation for a new plant. Training System and Relay Desk revisit two parts of that job.",
+        "zh": "我從接同事的報修電話做起，後來主導新廠資訊建置。Training System 與 Relay Desk 分別處理當時很熟悉的兩件事，員工訓練和設備報修。"
       },
       "kicker": {
-        "en": "01 · Enterprise systems and cybersecurity",
-        "zh": "01 · 企業系統與資訊安全"
+        "en": "01 · Projects",
+        "zh": "01 · 專案"
       },
       "projects": [
         {
@@ -76,12 +76,12 @@
           "repo": "teddashh/Training-System",
           "name": "Training System",
           "mark": "TS",
-          "palette": "blue",
+          "palette": "teal",
           "status": "active",
-          "stack": "Python · Django · TypeScript · SCORM 2004",
+          "stack": "Django · PostgreSQL · SCORM 2004",
           "line": {
-            "en": "A shift lead finds 108 units on the cart against 120 on the order. This training system lets learners practice the handoff, then tests their judgment on a different order.",
-            "zh": "工單寫了 120 件，推車上只有 108 件。學員先練習怎麼交班，再用另一張工單測驗，判斷哪些貨可以放行。"
+            "en": "A shift supervisor needs to know who can apply the procedure on a new order. I designed the system to track attendance, course completion, and exam results separately.",
+            "zh": "交班主管需要知道員工遇到新工單時，能否正確判斷哪些貨可以放行。我在訓練系統中把出席、完課與考試結果分開記錄。"
           },
           "links": [
             {
@@ -103,12 +103,12 @@
           "repo": "teddashh/helpdesk-system",
           "name": "Relay Desk",
           "mark": "RD",
-          "palette": "blue",
+          "palette": "amber",
           "status": "active",
-          "stack": "TypeScript · PostgreSQL · Redis · Docker",
+          "stack": "TypeScript · PostgreSQL · Redis",
           "line": {
-            "en": "Support staff open a ticket from an assigned laptop, reply to its user, and find that conversation in the asset history. Relay Desk also imports inventory from Snipe-IT.",
-            "zh": "服務台人員可以從已配發的筆電建立工單、回覆使用者，日後再從設備履歷查到對話。也可匯入 Snipe-IT 的資產資料。"
+            "en": "I linked service tickets to equipment records. Support staff can check who has a laptop, review past repairs, and reply to the current user from one screen.",
+            "zh": "我把報修工單與資產履歷串在一起。服務台人員在同一畫面就能確認筆電由誰保管、查閱歷次報修紀錄並回覆使用者。"
           },
           "release": "latest",
           "page": "https://teddashh.github.io/helpdesk-system/"
@@ -118,12 +118,12 @@
           "repo": "TED-H-com/ai-security-scanner",
           "name": "ai-security-scanner",
           "mark": "SS",
-          "palette": "blue",
+          "palette": "graphite",
           "status": "active",
           "release": "latest",
           "line": {
-            "en": "Reviewers can trace each finding to its source and see which checks finished, failed, or were skipped. The desktop app exports reports in English and Traditional Chinese.",
-            "zh": "審查人員可以追溯每項發現的來源，並分辨哪些檢查已完成、失敗或略過。桌面程式可匯出英文與繁體中文報告。"
+            "en": "Which checks actually ran? I combined reports from existing tools and linked each finding to its source so reviewers can see gaps in coverage.",
+            "zh": "這次到底查了哪些項目？我整合多套資安工具的報告，讓審查人員能追溯每項發現的出處，也看得出哪些檢查還沒完成。"
           },
           "stack": "Rust · Tauri · React",
           "links": [
@@ -147,10 +147,10 @@
           "mark": "FV",
           "palette": "blue",
           "status": "active",
-          "stack": "Go · TypeScript · NetBird",
+          "stack": "Go · NetBird",
           "line": {
-            "en": "Organizations running their own NetBird network can manage memberships, devices, and usage across exit nodes. Operators supply the infrastructure.",
-            "zh": "自架 NetBird 網路的組織可以管理會員與裝置，並彙整不同出口節點的用量。主機和網路環境由營運者提供。"
+            "en": "NetBird handles connections. I added membership management and usage accounting so administrators can reconcile traffic across devices and network exits.",
+            "zh": "連線由 NetBird 負責。我另外開發會員與用量管理服務，讓管理員能核對同一會員經不同裝置和出口節點產生的流量。"
           },
           "release": "latest",
           "page": {
@@ -163,13 +163,18 @@
           "repo": "TED-H-com/idn-homograph-example",
           "name": "IDN Homograph Demo",
           "mark": "IDN",
-          "palette": "blue",
-          "status": "stable",
-          "line": {
-            "en": "A bilingual awareness exercise asks readers to compare two similar web addresses, then explains how Unicode characters can make different names look alike.",
-            "zh": "中英雙語資安教材。讀者先比較兩個外觀近似的網址，再了解不同的 Unicode 字元為什麼看起來一樣。"
+          "palette": {
+            "base": "graphite",
+            "accent": "#ffd5cc",
+            "signal": "#e5372b",
+            "kicker": "#b42318"
           },
-          "stack": "HTML · CSS · JavaScript",
+          "status": "notes",
+          "line": {
+            "en": "I designed a bilingual exercise in which staff compare two similar web addresses and identify the character that changes the domain name.",
+            "zh": "我設計了一份雙語資安練習，讓同仁比較兩個相似的網址，找出哪一個字元讓它們指向不同網域。"
+          },
+          "stack": "Unicode · HTML",
           "links": [
             {
               "href": "https://project-9ogsa.vercel.app",
@@ -193,24 +198,24 @@
         "zh": "AI 應用"
       },
       "title": {
-        "en": "AI governance and model evaluation",
-        "zh": "AI 治理與模型評估"
+        "en": "AI applications",
+        "zh": "AI 應用"
       },
       "title_short": {
         "en": "Applied AI",
         "zh": "AI 應用"
       },
       "summary": {
-        "en": "Model access, sources, and peer review",
-        "zh": "模型權限、資料出處與交叉審查"
+        "en": "Model access, retrieval, and review",
+        "zh": "模型授權、資料檢索與審查"
       },
       "intro": {
-        "en": "See how teams set model permissions, compare answers, and trace a claim back to the material behind it.",
-        "zh": "團隊如何設定模型權限、比較回答，並回到原始資料查核一段說法。"
+        "en": "Control AI Chat checks what an organization sends to a provider. AI-Sister lets a reader open the source behind a sentence. The other projects explore how models can review one another’s work.",
+        "zh": "Control AI Chat 處理組織能把哪些內容交給模型供應商。AI-Sister 讓使用者回查回答的出處。其他作品則探索如何分派工作，讓不同模型互相審查。"
       },
       "kicker": {
-        "en": "02 · AI governance and model evaluation",
-        "zh": "02 · AI 治理與模型評估"
+        "en": "02 · Projects",
+        "zh": "02 · 專案"
       },
       "projects": [
         {
@@ -221,10 +226,10 @@
           "palette": "blue",
           "status": "active",
           "line": {
-            "en": "Administrators assign models by group and set spending limits. The chat service checks prompts and replies against policy and records decisions for auditors.",
-            "zh": "管理員依群組開放模型並設定預算。系統按政策檢查提問與回答，記錄每次處理結果，供稽核人員查閱。"
+            "en": "I designed a self-hosted AI chat service with group permissions and spending limits. Each request leaves a record of the policy checks and actual cost.",
+            "zh": "我設計的自架 AI 對話系統讓管理員依群組開放模型、設定預算。稽核人員可以核對每次請求的政策檢查結果與實際費用。"
           },
-          "stack": "TypeScript · Hono · React · SQLite · Docker",
+          "stack": "TypeScript · SQLite · Docker",
           "release": "latest",
           "page": {
             "en": "https://ted-h-com.github.io/Control-AI-Chat/?lang=en",
@@ -236,14 +241,14 @@
           "repo": "TED-H-com/AI-Sister",
           "name": "AI-Sister",
           "mark": "AS",
-          "palette": "blue",
+          "palette": "rose",
           "status": "early",
           "release": "prerelease",
           "line": {
-            "en": "Find an earlier screen by searching text recognized on your computer. In this alpha, a selected AI tool can receive matching text with your permission and cite the source.",
-            "zh": "用本機辨識的文字找回先前的畫面。這個測試版在取得同意後，才會把相關文字交給你選的 AI 工具，讓回答附上出處。"
+            "en": "When a desktop assistant cites a past decision, how can you check it? I designed a local search that links each cited sentence back to the corresponding screen record.",
+            "zh": "桌面助理提到一項過去的決定，該怎麼查證？我把本機檢索和畫面紀錄連在一起，讓使用者能逐句點開出處。"
           },
-          "stack": "Tauri 2 · Rust · SQLite · Local OCR",
+          "stack": "Rust · SQLite · OCR",
           "page": {
             "en": "https://ted-h-com.github.io/AI-Sister/en/",
             "zh": "https://ted-h-com.github.io/AI-Sister/"
@@ -258,10 +263,10 @@
           "status": "stable",
           "release": "latest",
           "line": {
-            "en": "Assign four AI services to draft and review an answer. Desktop snapshots and replay let you inspect the exchanges that led to the final draft.",
-            "zh": "讓四個 AI 服務分工起草、互評，再從桌面版儲存的快照與重播紀錄，查看定稿前每一輪討論。"
+            "en": "An objection can disappear from a final draft. I added snapshots and replay so reviewers can follow how the AI services challenged and revised each answer.",
+            "zh": "定稿時，早先的反對意見可能已經不見了。我設計了快照與重播功能，讓審查者能回看各個 AI 服務如何質疑和修改答案。"
           },
-          "stack": "Tauri 2 · React · TypeScript · Rust",
+          "stack": "Tauri 2 · Rust · TypeScript",
           "links": [
             {
               "href": "https://github.com/TED-H-com/multi-ai-chat-desktop/releases/latest",
@@ -281,14 +286,14 @@
           "repo": "TED-H-com/multi-ai-chat",
           "name": "Multi-AI Chat",
           "mark": "MC",
-          "palette": "blue",
+          "palette": "amber",
           "status": "active",
           "release": "latest",
           "line": {
-            "en": "A Chrome side panel coordinates four signed-in AI tabs. It saves progress so a browser extension restart can resume the discussion.",
-            "zh": "透過 Chrome 側邊面板協調四個已登入的 AI 分頁。擴充功能會儲存進度，重新啟動後可以接續討論。"
+            "en": "My Chrome extension coordinates several AI conversations in one side panel. It saves progress between turns so a background restart need not interrupt a review.",
+            "zh": "我開發的 Chrome 擴充功能透過同一個側邊面板協調多個 AI 對話，逐輪保存進度，讓背景服務重新啟動後仍可接續審查。"
           },
-          "stack": "Chrome MV3 · React · TypeScript",
+          "stack": "Chrome Manifest V3 · TypeScript",
           "page": {
             "en": "https://ted-h-com.github.io/multi-ai-chat/?lang=en",
             "zh": "https://ted-h-com.github.io/multi-ai-chat/?lang=zh-TW"
@@ -299,14 +304,14 @@
           "repo": "TED-H-com/multi-ai-terminal",
           "name": "Multi-AI Terminal",
           "mark": "MT",
-          "palette": "blue",
+          "palette": "graphite",
           "status": "paused",
           "release": "latest",
           "line": {
-            "en": "A local coding workspace assigns tasks in stages. The report distinguishes generated code, review decisions, and work that passed verification.",
-            "zh": "在本機分階段指派程式開發工作。報告分開標示模型產出的程式、審查決定與已通過驗證的工作。"
+            "en": "I separated code generation, review, and verification in a local workspace. A reviewer can inspect the patch and test record behind each decision.",
+            "zh": "我把程式產生、審查和驗證分成三個階段。審查人員可以在本機查閱每次決定所依據的修改內容與測試紀錄。"
           },
-          "stack": "TypeScript · React · Node.js · Tauri 2",
+          "stack": "TypeScript · Node.js · Git",
           "page": {
             "en": "https://ted-h-com.github.io/multi-ai-terminal/?lang=en",
             "zh": "https://ted-h-com.github.io/multi-ai-terminal/?lang=zh-TW"
@@ -317,13 +322,13 @@
           "repo": "TED-H-com/ai-brainstorming",
           "name": "AI Brainstorming",
           "mark": "AB",
-          "palette": "blue",
+          "palette": "violet",
           "status": "paused",
           "line": {
-            "en": "Submit an idea for 5, 12, or 16 rounds of review. A saved link lets you return to the discussion and download the transcript as Markdown.",
-            "zh": "提交構想後，可選擇 5、12 或 16 輪審查。保留連結就能回來查看討論，並下載 Markdown 紀錄。"
+            "en": "Authors can leave a proposal with a panel of AI models and return to a written critique. I designed the session records so the discussion remains available for review.",
+            "zh": "提案人可以先離開，等模型討論完再回來看書面意見。我把各輪發言保存下來，讓提案人能追查結論怎麼形成。"
           },
-          "stack": "Hono · React · SQLite · OpenRouter",
+          "stack": "TypeScript · SQLite · OpenRouter",
           "page": {
             "en": "https://ted-h-com.github.io/ai-brainstorming/?lang=en",
             "zh": "https://ted-h-com.github.io/ai-brainstorming/?lang=zh-TW"
@@ -334,13 +339,13 @@
           "repo": "TED-H-com/claude-idea-review-skill",
           "name": "Claude Idea Review Skill",
           "mark": "IR",
-          "palette": "blue",
-          "status": "stable",
+          "palette": "amber",
+          "status": "utility",
           "line": {
-            "en": "Claude examines an idea from four perspectives and saves a printable report with a recommendation and a stopping condition.",
-            "zh": "Claude 從四個角度檢視構想，再把建議與停止條件整理成可列印的報告。"
+            "en": "I wrote a Claude Code skill that reviews a proposal from four perspectives. Its report states what to test next and when to stop investing in the idea.",
+            "zh": "我撰寫的 Claude Code 技能從四個角度審查提案，列出下一步要驗證的假設，以及應該停止投入的條件。"
           },
-          "stack": "Claude Code skill · Python",
+          "stack": "Claude Code · Python",
           "page": {
             "en": "https://ted-h-com.github.io/claude-idea-review-skill/?lang=en",
             "zh": "https://ted-h-com.github.io/claude-idea-review-skill/?lang=zh-TW"
@@ -351,13 +356,13 @@
           "repo": "TED-H-com/metamuse-cli",
           "name": "MetaMuse CLI",
           "mark": "Mm",
-          "palette": "blue",
+          "palette": "teal",
           "status": "early",
           "line": {
-            "en": "Search imported comments and transcripts locally, then save a draft with citations that lead back to the original passages.",
-            "zh": "在本機搜尋匯入的留言與逐字稿，把草稿和引用來源一起保存，方便逐段查證。"
+            "en": "An editor checking a quote needs the surrounding conversation. I linked drafts to imported comments and transcripts in a searchable local archive.",
+            "zh": "編輯核對引文時，需要前後文。我把草稿連回匯入的留言與逐字稿，讓編輯能在本機搜尋並核對原文。"
           },
-          "stack": "Python · CLI · MCP · SQLite",
+          "stack": "Python · SQLite · MCP",
           "release": "prerelease",
           "page": {
             "en": "https://ted-h-com.github.io/metamuse-cli/?lang=en",
@@ -369,13 +374,13 @@
           "repo": "TED-H-com/Web_Comfyui",
           "name": "Web ComfyUI",
           "mark": "WC",
-          "palette": "blue",
+          "palette": "violet",
           "status": "active",
           "line": {
-            "en": "Organize characters, media, and generation jobs in one web console. The public demo shows the controls. Generating media requires a separate ComfyUI installation.",
-            "zh": "從同一個網頁管理角色、素材與生成工作。公開示範可試用操作介面，實際生成需要另外安裝 ComfyUI。"
+            "en": "Before submitting a job, creators can see which models and processing steps it needs. I brought those requirements, media, and job history into one ComfyUI console.",
+            "zh": "創作者送出影音生成工作前，可以先確認需要哪些模型和處理步驟。我把這些條件、素材與歷次工作紀錄放進同一個 ComfyUI 介面。"
           },
-          "stack": "Python · ComfyUI · JavaScript",
+          "stack": "Python · ComfyUI",
           "page": {
             "en": "https://ted-h-com.github.io/Web_Comfyui/?lang=en",
             "zh": "https://ted-h-com.github.io/Web_Comfyui/?lang=zh-TW"
@@ -400,24 +405,24 @@
         "zh": "自動化"
       },
       "title": {
-        "en": "AI agents and automation",
-        "zh": "AI 代理與自動化"
+        "en": "Agent operations",
+        "zh": "代理程式維運"
       },
       "title_short": {
         "en": "Automation",
         "zh": "自動化"
       },
       "summary": {
-        "en": "Deployment, review, and local automation",
-        "zh": "部署、審核與本機自動化"
+        "en": "Deployment and verification",
+        "zh": "部署與驗證"
       },
       "intro": {
-        "en": "Follow a software change from assignment to verification, or see where an administrator approves a new device.",
-        "zh": "追蹤軟體從指派到驗證的過程，也能查看新增裝置時，哪一步需要管理員核准。"
+        "en": "An installer can finish while a machine still has the old settings. In AI-Intune, the operator can compare the expected configuration with the device report.",
+        "zh": "安裝程序跑完，電腦上仍可能是舊設定。AI-Intune 讓管理員能把原先指派的設定和裝置回報放在一起比對。"
       },
       "kicker": {
-        "en": "03 · AI agents and automation",
-        "zh": "03 · AI 代理與自動化"
+        "en": "03 · Projects",
+        "zh": "03 · 專案"
       },
       "projects": [
         {
@@ -425,13 +430,13 @@
           "repo": "TED-H-com/AI-Intune",
           "name": "AI-Intune",
           "mark": "IN",
-          "palette": "blue",
+          "palette": "lime",
           "status": "active",
           "line": {
-            "en": "A separate verifier checks whether a deployment reached the intended state. Operators can compare that verdict with the installation log on Linux, macOS, and Windows.",
-            "zh": "由另一台主機驗證部署是否符合指定狀態。管理員可比對驗證結果與 Linux、macOS、Windows 電腦的安裝紀錄。"
+            "en": "I designed a management service for computers running AI coding agents. It compares assigned settings with device reports and calls for a separate check before a wider rollout.",
+            "zh": "我為執行 AI 程式開發工具的電腦設計管理系統，逐台核對指定設定與實際回報。擴大部署之前，再由另一台主機驗證結果。"
           },
-          "stack": "Go · Linux · macOS · Windows",
+          "stack": "Go · MCP · Linux",
           "release": "latest",
           "page": {
             "en": "https://ted-h-com.github.io/AI-Intune/?lang=en",
@@ -446,10 +451,10 @@
           "palette": "blue",
           "status": "active",
           "line": {
-            "en": "Project teams can open the original issue, discuss a proposed change, and inspect delivery records from the same web or desktop workspace.",
-            "zh": "團隊能從網頁或桌面版查閱原始問題、討論修改建議，並核對交付紀錄。"
+            "en": "A project lead can trace a proposed change from discussion to approval and delivery. I connected those records in a shared dashboard for Better Agent Terminal.",
+            "zh": "專案負責人可以從原始討論追溯到變更核准與交付紀錄。我為使用 Better Agent Terminal 的團隊開發儀表板，把這些紀錄串起來。"
           },
-          "stack": "Python · Web · Tauri · MCP",
+          "stack": "Python · Tauri · MCP",
           "release": "latest",
           "links": [
             {
@@ -477,11 +482,11 @@
           "repo": "TED-H-com/agentic-smart-home",
           "name": "Agentic Smart Home",
           "mark": "AH",
-          "palette": "blue",
+          "palette": "moss",
           "status": "active",
           "line": {
-            "en": "The local Home Assistant integration lists discovered devices and asks an administrator to review them before adding them through supported setup flows.",
-            "zh": "本機整合會列出 Home Assistant 探索到的裝置。管理員確認後，才透過支援的原生設定流程加入裝置。"
+            "en": "I developed a local Home Assistant integration that lists newly discovered devices and leaves the decision to add them with the administrator.",
+            "zh": "我開發的 Home Assistant 本機整合會列出新發現的裝置，由管理員逐項核對，再決定是否加入。"
           },
           "stack": "Python · Home Assistant OS",
           "release": "latest",
@@ -495,14 +500,14 @@
           "repo": "TED-H-com/TokenMonster",
           "name": "TokenMonster",
           "mark": "TM",
-          "palette": "blue",
+          "palette": "rose",
           "status": "paused",
           "release": "latest",
           "line": {
-            "en": "A local dashboard compares token usage across four coding tools. Eleven companion characters unlock as the usage records reach milestones.",
-            "zh": "在本機儀表板比較四種程式開發工具的 token 用量。使用紀錄達到里程碑時，可逐步解鎖 11 個陪伴角色。"
+            "en": "Four coding tools store usage in different formats. I normalized their local records so users can compare token consumption by date, provider, and model.",
+            "zh": "四種 AI 開發工具各自記錄用量。我把本機紀錄整理成一致的格式，方便使用者按日期、服務商與模型比較 token 消耗量。"
           },
-          "stack": "TypeScript · Electron · Node.js · SQLite",
+          "stack": "TypeScript · Electron · TokenTracker",
           "page": {
             "en": "https://ted-h-com.github.io/TokenMonster/?lang=en",
             "zh": "https://ted-h-com.github.io/TokenMonster/?lang=zh-TW"
@@ -513,11 +518,11 @@
           "repo": "TED-H-com/mcp-memory-server",
           "name": "MCP Memory Server",
           "mark": "MM",
-          "palette": "blue",
+          "palette": "teal",
           "status": "paused",
           "line": {
-            "en": "Keep decisions, resolved issues, and open questions in separate SQLite databases for each workspace. Agents retrieve relevant records through MCP.",
-            "zh": "每個工作區使用獨立的 SQLite 資料庫，保存決策、已解決的問題與待辦議題。AI 代理透過 MCP 查詢相關紀錄。"
+            "en": "A project decision carries different weight from an open question. I designed a workspace database that keeps them distinct when an AI assistant retrieves earlier records.",
+            "zh": "專案做過哪些決定，還有哪些問題沒解決？我在每個工作區分開保存這兩種紀錄，讓 AI 助理能透過 MCP 查詢。"
           },
           "stack": "Python · FastMCP · SQLite",
           "page": {
@@ -530,14 +535,14 @@
           "repo": "TED-H-com/openclaw-hermes-watcher",
           "name": "openclaw-hermes-watcher",
           "mark": "HW",
-          "palette": "blue",
+          "palette": "moss",
           "status": "stable",
           "release": "latest",
           "line": {
-            "en": "Hermes proposes changes to an OpenClaw installation. A script monitors the configuration, and high-risk changes require the operator’s approval.",
-            "zh": "Hermes 提出 OpenClaw 調整建議，監控程式定期核對設定。高風險變更須經管理員核准。"
+            "en": "I added monitoring and approval rules to an existing OpenClaw installation. Hermes proposes updates, and the operator reviews high-risk changes.",
+            "zh": "我在既有的 OpenClaw 環境加入監控與核准規則。Hermes 提出更新建議，高風險變更交由管理員審核。"
           },
-          "stack": "Bash · systemd · YAML",
+          "stack": "Bash · systemd",
           "page": {
             "en": "https://ted-h-com.github.io/openclaw-hermes-watcher/?lang=en",
             "zh": "https://ted-h-com.github.io/openclaw-hermes-watcher/?lang=zh-TW"
@@ -548,13 +553,13 @@
           "repo": "TED-H-com/bat-cowork",
           "name": "bat-cowork",
           "mark": "BC",
-          "palette": "blue",
+          "palette": "lime",
           "status": "early",
           "line": {
-            "en": "This prototype assigns one person to direct a shared task. A browser interface can read the local service. The desktop client remains unfinished.",
-            "zh": "這個原型讓一人主導一項協作任務。瀏覽器可以讀取本機服務，桌面版仍在開發中。"
+            "en": "I prototyped a collaboration model where one person directs a coding agent while others comment or propose changes. The desktop client is still in development.",
+            "zh": "我以原型測試多人協作方式，由一人指揮開發代理，其他人留言或提出修改建議。桌面版仍在開發中。"
           },
-          "stack": "TypeScript · Node.js · Tauri",
+          "stack": "TypeScript · Paseo",
           "page": {
             "en": "https://ted-h-com.github.io/bat-cowork/?lang=en",
             "zh": "https://ted-h-com.github.io/bat-cowork/?lang=zh-TW"
@@ -565,13 +570,13 @@
           "repo": "TED-H-com/clawd-lobster",
           "name": "Clawd-Lobster",
           "mark": "CL",
-          "palette": "blue",
+          "palette": "ember",
           "status": "paused",
           "line": {
-            "en": "An experimental Claude Code toolkit combines four review roles, memory for each workspace, and scheduled Git synchronization between computers.",
-            "zh": "實驗性的 Claude Code 工具組，整合四種審查角色、各工作區的記憶，以及電腦之間的 Git 定時同步。"
+            "en": "I tested how a team could keep design reviews, project memory, and code in sync when switching computers. The experiment used Claude Code and Git.",
+            "zh": "我用 Claude Code 和 Git 測試跨電腦協作，讓團隊換機時能一併取得設計審查紀錄、專案背景與程式碼。"
           },
-          "stack": "Python · MCP · SQLite · Claude Code",
+          "stack": "Python · Claude Code · MCP",
           "page": {
             "en": "https://ted-h-com.github.io/clawd-lobster/?lang=en",
             "zh": "https://ted-h-com.github.io/clawd-lobster/?lang=zh-TW"
@@ -582,13 +587,13 @@
           "repo": "TED-H-com/agy-openai-shim",
           "name": "agy-openai-shim",
           "mark": "AG",
-          "palette": "blue",
+          "palette": "amber",
           "status": "early",
           "line": {
-            "en": "A local adapter lets software that uses the OpenAI chat format send a request to the Antigravity command line.",
-            "zh": "本機轉接程式讓採用 OpenAI 聊天格式的工具，透過 Antigravity 命令列送出請求。"
+            "en": "This local adapter translates chat requests for the Antigravity command line. I added a Python interface to an existing open-source client.",
+            "zh": "這個本機轉接工具能把 OpenAI 格式的對話請求交給 Antigravity 命令列處理。我在既有開源用戶端上加了一層 Python 介面。"
           },
-          "stack": "Python · Antigravity CLI · systemd",
+          "stack": "Python · Antigravity CLI",
           "page": {
             "en": "https://ted-h-com.github.io/agy-openai-shim/?lang=en",
             "zh": "https://ted-h-com.github.io/agy-openai-shim/?lang=zh-TW"
@@ -603,24 +608,24 @@
         "zh": "社群與工具"
       },
       "title": {
-        "en": "Community software, documents, and learning",
-        "zh": "社群軟體、文件工具與學習筆記"
+        "en": "Community and experiments",
+        "zh": "社群與實驗"
       },
       "title_short": {
         "en": "Community and tools",
         "zh": "社群與工具"
       },
       "summary": {
-        "en": "FreeTWAI, documents, and experiments",
-        "zh": "自由工坊、文件處理與實驗作品"
+        "en": "Community contributions and personal tools",
+        "zh": "社群協作與個人工具"
       },
       "intro": {
-        "en": "My contributions to FreeTWAI appear alongside tools for editing documents, preparing talks, and sharing study notes.",
-        "zh": "收錄我參與自由工坊的協作、文件編輯與簡報製作工具，以及學習筆記。"
+        "en": "My contributions to FreeTWAI sit alongside document tools, notes, and small experiments.",
+        "zh": "這一區收錄我在自由工坊參與的開發，以及文件工具、學習筆記與小型實驗。"
       },
       "kicker": {
-        "en": "04 · Community software, documents, and learning",
-        "zh": "04 · 社群軟體、文件工具與學習筆記"
+        "en": "04 · Projects",
+        "zh": "04 · 專案"
       },
       "projects": [
         {
@@ -628,12 +633,12 @@
           "repo": "FreeTWAI/freedom-platform",
           "name": "Freedom Platform · FreeTWAI",
           "mark": "FP",
-          "palette": "blue",
+          "palette": "moss",
           "status": "active",
           "stack": "TypeScript · PostgreSQL",
           "line": {
-            "en": "I contribute to FreeTWAI’s shared platform. I labeled preview features for agent permissions and helped publish version 0.14.1.",
-            "zh": "我參與自由工坊的共同開發，標明哪些代理權限仍在預覽階段，也協助發布 0.14.1 版。"
+            "en": "I help maintain FreeTWAI’s community platform. I clarified which agent permissions were still in preview, fixed links to unlisted guilds, and helped publish a release.",
+            "zh": "我參與維護自由工坊的社群平台，標示仍在預覽階段的代理權限、修正已下架公會的連結，並協助發布版本。"
           },
           "release": "latest",
           "links": [
@@ -655,12 +660,12 @@
           "repo": "teddashh/pdf-helper",
           "name": "PDF Helper",
           "mark": "PH",
-          "palette": "blue",
+          "palette": "violet",
           "status": "active",
           "stack": "JavaScript · Python · Tesseract",
           "line": {
-            "en": "Reorder pages and prepare booklets in the browser. A local installation adds 40 document tools, including text recognition and Office conversion.",
-            "zh": "在瀏覽器重新排列頁面、製作小冊子。本機安裝版提供 40 種文件工具，包含文字辨識與 Office 格式轉換。"
+            "en": "Staff can compare a PDF page before and after each processing step. I designed batch recovery to retry unfinished files while preserving completed work.",
+            "zh": "使用者能逐步比對同一頁 PDF 處理前後的差異。我設計的批次復原機制會保留已完成的檔案，只重試未完成的項目。"
           },
           "release": "latest",
           "page": "https://teddashh.github.io/pdf-helper/"
@@ -670,12 +675,12 @@
           "repo": "teddashh/slides-helper",
           "name": "Slides Helper",
           "mark": "SH",
-          "palette": "blue",
+          "palette": "rose",
           "status": "active",
-          "stack": "Node.js · JavaScript · SQLite",
+          "stack": "JavaScript · Node.js · SQLite",
           "line": {
-            "en": "Prepare an outline from source files, review each slide for missing material and layout problems, then rehearse with the same deck.",
-            "zh": "從素材整理大綱，逐頁核對必要內容與版面，再用同一份簡報演練。"
+            "en": "My presentation editor shows the original slide alongside an AI revision. Authors decide which changes to accept and can restore an earlier version.",
+            "zh": "我開發的簡報編輯工具會並排顯示原稿與 AI 改稿。作者可逐頁選擇要採用的變更，也能還原先前版本。"
           },
           "release": "latest",
           "page": "https://teddashh.github.io/slides-helper/"
@@ -684,13 +689,13 @@
           "slug": "freeworkshop-issue-assets",
           "name": "freeworkshop-issue-assets",
           "mark": "FW",
-          "palette": "blue",
+          "palette": "teal",
           "status": "utility",
           "line": {
-            "en": "The FreeTWAI Discord bot stores screenshots for confirmed GitHub issues here so readers can still see them after attachment links expire.",
-            "zh": "自由工坊的 Discord 機器人把已確認要提交的 GitHub 議題截圖存放在這裡。原附件連結過期後，讀者仍能看到圖片。"
+            "en": "Discord attachment links can expire while a report is still open. I maintain a public archive for screenshots attached to FreeTWAI issues on GitHub.",
+            "zh": "問題還沒解決，Discord 附件連結就可能已經過期。我為自由工坊維護公開截圖庫，保存 GitHub 問題回報所需的畫面。"
           },
-          "stack": "GitHub · Discord bot",
+          "stack": "GitHub Issues",
           "repo": "teddashh/freeworkshop-issue-assets",
           "page": {
             "en": "https://teddashh.github.io/freeworkshop-issue-assets/?lang=en",
@@ -706,10 +711,10 @@
           "palette": "blue",
           "status": "notes",
           "line": {
-            "en": "Traditional Chinese notes use the scoring rules of Beyblade X to explain how to assign three different roles in a match.",
-            "zh": "從戰鬥陀螺 Beyblade X 的計分規則出發，分析三顆陀螺在一場比賽裡各自適合的角色。"
+            "en": "I edited AI-Sister discussions into Traditional Chinese practice notes on choosing a three-top lineup under the Beyblade X scoring rules.",
+            "zh": "我把 AI-Sister 的討論整理成繁體中文練習筆記，分析如何依戰鬥陀螺 Beyblade X 的計分規則安排三顆陀螺的出賽順序。"
           },
-          "stack": "Markdown · 繁體中文",
+          "stack": "Markdown",
           "page": {
             "en": "https://ted-h-com.github.io/zhan-dou-tuo-luo/?lang=en",
             "zh": "https://ted-h-com.github.io/zhan-dou-tuo-luo/?lang=zh-TW"
@@ -721,11 +726,11 @@
           "name": "Reset Therapy",
           "name_zh": "重置 Therapy",
           "mark": "RT",
-          "palette": "blue",
+          "palette": "lime",
           "status": "toy",
           "line": {
-            "en": "A browser parody simulates four AI usage counters. Resetting them releases a golden dragon and leaves real account quotas untouched.",
-            "zh": "瀏覽器小遊戲模擬四組 AI 用量。按下重置會放出金龍，實際帳戶的額度不會改變。"
+            "en": "I made a browser game that parodies AI usage limits. Players reset imaginary counters to release a golden dragon.",
+            "zh": "我把等待 AI 額度重置的經驗做成瀏覽器小遊戲。玩家按下模擬計數器的重置鍵，就能放出金龍。"
           },
           "stack": "HTML · JavaScript",
           "links": [
@@ -750,27 +755,27 @@
   ],
   "about": {
     "kicker": {
-      "en": "Experience",
-      "zh": "經歷"
+      "en": "Manufacturing systems",
+      "zh": "製造業資訊系統"
     },
     "title": {
-      "en": "Ted Huang",
-      "zh": "Ted Huang"
+      "en": "What belongs in a management report?",
+      "zh": "經營報表該留哪些數字？"
     },
     "body": [
       {
-        "en": "I studied computer science at National Central University in Taiwan and earned an M.S. in Computer Information Systems from Florida Institute of Technology.",
-        "zh": "我在國立中央大學讀資訊工程，後來在佛羅里達理工學院取得電腦資訊系統碩士學位。"
+        "en": "At Diamond Wipes, I led a business intelligence rollout across six departments. Together we narrowed more than 500 potential performance indicators to fewer than 100.",
+        "zh": "在 Diamond Wipes，我主導六個部門導入商業智慧系統。我們從 500 多項候選指標裡，篩選出不到 100 項。"
       },
       {
-        "en": "At Diamond Wipes International, my team collected production data from more than 100 packaging and filling machines in SQL Server. We used those records to automate daily reports on overall equipment effectiveness (OEE).",
-        "zh": "在 Diamond Wipes International，我和團隊把 100 多台包裝機與充填機的生產資料匯入 SQL Server，讓系統每天自動產出設備綜合效率（OEE）報表。"
-      },
-      {
-        "en": "I now work in enterprise cybersecurity. In my AI projects, I focus on what a person can verify, from the source behind an answer to the software version a machine actually runs.",
-        "zh": "現在我從事企業資安。開發 AI 工具時，我關心使用者能查證哪些事，例如一段回答的出處，或電腦實際執行的軟體版本。"
+        "en": "The production team could look at downtime and yield. At monthly reviews, management could examine those numbers alongside delivery performance and gross margin.",
+        "zh": "生產團隊需要追蹤停機時間和良率。到了經營月會，主管還得把這些數字和準時交貨率、毛利率放在一起看。"
       }
-    ]
+    ],
+    "quote": {
+      "en": "When a number looks wrong, how far back can I trace it?",
+      "zh": "報表裡有個數字不對，我能一路查回哪一筆紀錄？"
+    }
   },
   "links": [
     {
@@ -787,13 +792,6 @@
     {
       "href": "https://www.linkedin.com/in/teddashh/",
       "label": "LinkedIn"
-    },
-    {
-      "href": "https://github.com/TED-H-com/ted-h-com.github.io/tree/main/kit",
-      "label": {
-        "en": "Page kit",
-        "zh": "頁面產生器"
-      }
     }
   ],
   "flows": [
@@ -1068,5 +1066,10 @@
       }
     }
   ],
-  "moved": []
+  "moved": [],
+  "selected": [
+    "Control-AI-Chat",
+    "AI-Intune",
+    "Training-System"
+  ]
 }

@@ -9,7 +9,7 @@ MODELS = json.loads((KIT / "workflows.json").read_text(encoding="utf-8"))
 FIELDS = {
     "problem": ("The problem", "問題"),
     "decision": ("Design decision", "設計取捨"),
-    "result": ("What works today", "實作成果"),
+    "result": ("Results", "實作成果"),
     "limit": ("Scope and limits", "適用範圍與限制"),
 }
 
@@ -60,6 +60,9 @@ def content(project, case, group, pages, repo, status, origin, date, csp):
     actions.append(f'<a class="button button-secondary" href="https://github.com/{R.href(repo)}">GitHub ↗</a>')
     actions.extend(R.anchor(link, "extra") for link in project.get("links", []))
     fields = []
+    tech = ""
+    if slug not in {"zhan-dou-tuo-luo", "reset-therapy", "freeworkshop-issue-assets", "idn-homograph-example"}:
+        tech = f'<strong>{bi("Key technologies", "關鍵技術")}</strong><p>{R.inline(project["stack"])}</p>'
     for key, labels in FIELDS.items():
         fields.append(f'<section><h2>{bi(*labels)}</h2>{R.bi(case[key], "p")}</section>')
         if key == "decision":
@@ -99,7 +102,7 @@ def content(project, case, group, pages, repo, status, origin, date, csp):
 {R.bi(name, 'h1')}{R.bi(project['line'], 'p')}
 <div class="button-row">{''.join(actions)}</div></header>
 {''.join(fields)}
-<footer><strong>{bi("Technology", "技術")}</strong><p>{R.inline(project['stack'])}</p>
+<footer>{tech}
 <small>{bi("Reviewed", "資料校對")} {R.attr(date)} · {R.inline(repo)}</small></footer>
 </article>
 <nav>{back}{following}</nav>

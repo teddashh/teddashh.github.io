@@ -1,110 +1,110 @@
 {
   "Training-System": {
     "problem": {
-      "en": "A supervisor needs to know whether the next shift can distinguish a missing unit from one held for rework. A course completion record alone cannot answer that question.",
-      "zh": "主管需要知道下一班能否分清數量短少與待重工的品項。單看完課紀錄，無法判斷員工會怎麼處理。"
+      "en": "The work order calls for 120 units. The cart holds 108. Before releasing a shipment, the shift lead has to reconcile the count with batch records and identify anything on hold.",
+      "zh": "工單列了 120 件，推車上只有 108 件。交班前，領班得核對批號和實際數量，查明哪些貨仍待確認，才能決定可放行的數量。"
     },
     "decision": {
-      "en": "I separated the lesson, optional practice, and graded exam. The exam changes the work order so learners have to apply the same rule to a new batch.",
-      "zh": "我把教材、選做練習與計分測驗分開。考試改用另一張工單，讓學員把同一套規則用在新的批次上。"
+      "en": "I separated instruction, practice, and assessment. Learners receive feedback during practice. The exam gives them a different order with units on hold and others awaiting rework.",
+      "zh": "我把教學、練習與考核分開。練習時，學員可以立即看到回饋。考試改用另一張工單，讓學員判斷該如何處理暫緩放行和需要重工的品項。"
     },
     "result": {
-      "en": "Supervisors can review attendance, completion, and exam results separately. In a local test with 10,000 records, limiting the activity query to 21 records cut median processing time for the first page from 3.051 to 0.489 milliseconds.",
-      "zh": "主管可以分別核對出席、完課與考試成績。本機以一萬筆紀錄測試，將活動查詢限制為 21 筆後，第一頁的處理時間中位數從 3.051 毫秒降至 0.489 毫秒。"
+      "en": "Instructors can see who attended, who completed a lesson, and which exam questions learners missed. They can revisit the specific decision that caused trouble in the handoff.",
+      "zh": "講師能分別查閱出席名單、完課紀錄與各題答錯的情況，再針對學員最常判斷錯誤的交班步驟補充說明。"
     },
     "limit": {
-      "en": "The measurement covers the demo’s first activity page. When moving a course to another learning system, instructors assign the exam separately and replace the public sample questions.",
-      "zh": "數據僅涵蓋示範系統的活動首頁。教材移到其他學習平臺時，講師需另外指派考試，並在正式測驗前換掉公開範例題。"
+      "en": "The exercise uses fictional orders. A SCORM export carries the lessons and practice. Instructors moving the course to another learning system assign the exam there separately.",
+      "zh": "示範採用虛構工單。SCORM 匯出檔包含教材與練習。講師把課程移到另一套學習系統時，要另外指派考試。"
     }
   },
   "Control-AI-Chat": {
     "problem": {
-      "en": "Two teams may use different models and budgets. An auditor needs to reconstruct why a message went through and what that request cost.",
-      "zh": "不同團隊可用的模型與預算各異。稽核人員需要查明某次提問為何獲准送出，以及實際花費。"
+      "en": "A department may have access to several models at different prices. When a charge is disputed, the reviewer needs to know which policy applied and how the service calculated the final cost.",
+      "zh": "部門能使用多種模型，各模型計價方式不同。核對一筆有爭議的費用時，審查人員需要知道當時適用哪項政策、最後如何結算。"
     },
     "decision": {
-      "en": "I linked model permissions to groups and reserved an estimated cost before each provider call. The service checks incoming and outgoing text against policy, then records usage and the policy decision.",
-      "zh": "我依群組設定模型權限，在每次呼叫服務前預留費用。系統按政策檢查輸入與輸出，記錄實際用量與處理決定。"
+      "en": "I tied model access to group membership. Before contacting the provider, the service checks the prompt and reserves an estimated amount. It checks the reply before display and settles the actual charge.",
+      "zh": "我依群組設定模型權限。系統先檢查提問、預留估計費用，再呼叫模型服務。顯示回答前還會檢查內容，並依實際用量結算。"
     },
     "result": {
-      "en": "Closing the browser mid-answer still leaves a cost record. Owners and compliance reviewers can export the audit trail and reconcile charges that exceeded the initial reservation.",
-      "zh": "即使用戶在回答途中關閉瀏覽器，系統仍會結算費用。工作區負責人與合規審查人員可匯出稽核紀錄，核對超出預留金額的項目。"
+      "en": "The service records the charge even if the employee closes the browser mid-answer. Reviewers can export the audit history and reconcile charges that exceeded the reserved amount.",
+      "zh": "員工在回答途中關閉瀏覽器，系統仍會記錄費用。審查人員能匯出稽核紀錄，逐筆核對超過預留金額的項目。"
     },
     "limit": {
-      "en": "The organization hosts the service and contracts with the model provider. The provider receives the approved content. The audit log has no external reference for independent verification.",
-      "zh": "組織自架服務並自行申請模型服務。模型供應商會收到通過政策檢查的內容。系統將稽核紀錄保存在同一個資料庫，預設沒有獨立的外部驗證依據。"
+      "en": "The organization operates the service and supplies its own provider account. Approved content goes to that provider. The audit log has no external reference for independent verification.",
+      "zh": "組織自行架設系統並申請模型服務帳號。通過政策檢查的內容會送往指定供應商。稽核紀錄尚無獨立的外部驗證依據。"
     }
   },
   "AI-Intune": {
     "problem": {
-      "en": "A coding agent can keep running after its sign-in expires. A deployment can also finish while a machine still uses old settings.",
-      "zh": "程式開發代理可能在登入過期後繼續執行。部署工作即使已結束，電腦也可能沿用舊設定。"
+      "en": "A process can keep running after a sign-in expires. An installer can finish while the computer still uses an earlier configuration. Neither signal alone tells the operator the machine is ready.",
+      "zh": "登入已經過期，程式仍可能繼續執行。安裝程序已結束，電腦也可能還在使用舊設定。管理員只看這兩項狀態，很難判斷電腦是否能正常工作。"
     },
     "decision": {
-      "en": "I separated the assigned policy, the device report, and independent verification. The management server compares the reported settings with the exact version assigned to each device.",
-      "zh": "我把指派的政策、裝置回報與獨立驗證分開。管理伺服器把裝置回報的設定與指定版本逐一比對。"
+      "en": "I kept the requested configuration, the device’s own report, and the independent check as separate records. The server compares the device report against the exact settings assigned to that machine.",
+      "zh": "我把指定設定、裝置自行回報的內容與獨立驗證結果分開保存。管理伺服器會逐台比對裝置回報是否符合指定的設定版本。"
     },
     "result": {
-      "en": "Operators can distinguish a missing report from a mismatch. They can also pause a deployment after the first group and compare the installer’s log with a separate verifier’s report.",
-      "zh": "管理員可以區分「尚未回報」與「設定不符」。第一批部署後也能暫停，核對安裝紀錄與另一台主機的驗證報告。"
+      "en": "An operator can distinguish a missing report from a mismatch. After the first deployment group, the operator can pause the rollout and compare the installer’s log with a separate host’s findings.",
+      "zh": "管理員能分辨哪些裝置尚未回報，哪些已回報但設定不符。完成第一批部署後，也能暫停後續作業，查對安裝紀錄與另一台主機的驗證結果。"
     },
     "limit": {
-      "en": "Package support varies by operating system. For example, the current adapters for Hermes Agent and BAT Server cover Linux only.",
-      "zh": "可安裝的套件依作業系統而異。例如，Hermes Agent 與 BAT Server 的安裝和驗證工具目前只支援 Linux。"
+      "en": "Linux is the production platform. Automated tests cover enrollment and selected package operations on macOS and Windows. Long-term use on physical Mac and Windows computers remains unverified.",
+      "zh": "目前正式運行的環境是 Linux。macOS 與 Windows 已透過自動化測試驗證裝置註冊與部分套件操作，實體電腦長期運行的情況仍待確認。"
     }
   },
   "AI-Sister": {
     "problem": {
-      "en": "You remember seeing a decision on screen but have forgotten which application or conversation it came from. A generated summary is difficult to check without the original passage.",
-      "zh": "你記得曾在畫面上看過一項決定，卻想不起是哪個程式或哪段對話。沒有原文，就很難核對 AI 整理的摘要。"
+      "en": "A decision appears during a call or in a document, but days later the person looking for it cannot remember which window to reopen. A summary helps only if the reader can check its source.",
+      "zh": "幾天前看過一項決定，現在卻想不起來該重開哪份文件或哪個視窗。找到摘要後，讀者還得能回到當時的紀錄查證。"
     },
     "decision": {
-      "en": "I kept screen capture, optical character recognition, and retrieval on the computer. With consent, the selected command-line assistant plans searches and receives matching text and references.",
-      "zh": "我把畫面擷取、文字辨識與檢索留在本機。取得同意後，使用者指定的命令列助理才會規劃查詢，並接收相關文字與出處。"
+      "en": "I kept screen capture, text recognition, and retrieval on the user’s computer. Once the user consents, the selected assistant requests local searches and receives the matching passages and references.",
+      "zh": "我讓畫面擷取、文字辨識和檢索都在使用者的電腦上進行。使用者同意後，指定的助理會提出查詢，再接收本機找到的段落和出處。"
     },
     "result": {
-      "en": "AI-Sister runs up to three local searches for a text question. Readers can open the records cited by individual sentences to see what was actually on screen.",
-      "zh": "每個文字問題最多執行三次本機查詢。讀者可以點開各句引用的紀錄，核對當時畫面上的內容。"
+      "en": "Readers can open the record behind a cited sentence and check the surrounding text. This lets them judge whether the evidence supports the answer.",
+      "zh": "讀者可以逐句點開出處，閱讀當時畫面上的前後文，自行判斷引用的資料能否支持答案。"
     },
     "limit": {
-      "en": "This is an alpha release. The selected assistant can process text outside the computer. Optional Azure speech synthesis requires separate consent to transmit the answer text.",
-      "zh": "目前為 Alpha 測試版。選用的助理可能在本機以外處理文字。若另行啟用 Azure 語音合成，需另外同意傳送回答文字。"
+      "en": "This is an alpha release. The selected assistant may process matching text outside the computer. Sending answer text to Azure for speech synthesis requires separate consent.",
+      "zh": "目前為 Alpha 測試版。選用的助理可能在本機以外處理文字。若要將回答傳給 Azure 合成語音，需另外取得使用者同意。"
     }
   },
   "helpdesk-system": {
     "problem": {
-      "en": "When a laptop changes hands, searching for the current user can miss earlier repairs. Moving inventory into a new system creates a second question about who may access those records.",
-      "zh": "筆電換人使用後，只查現任使用者可能找不到過去的報修紀錄。移轉資產資料時，還要釐清誰能查看紀錄。"
+      "en": "A laptop may change hands while a support request is open. An earlier reply or inventory export may point to the wrong employee by the time a technician links the device.",
+      "zh": "工單還沒結案，筆電就可能已經轉交別人使用。技術人員要把設備連到工單時，先前的回覆或資產清冊可能仍是舊資料。"
     },
     "decision": {
-      "en": "I linked support conversations to devices and kept equipment assignments separate from sign-in rights. An administrator can preview an inventory import on a restored Snipe-IT snapshot.",
-      "zh": "我把報修對話連到設備，將設備領用紀錄和登入權限分開。管理員可先用還原的 Snipe-IT 資料快照預覽匯入結果。"
+      "en": "I placed equipment assignments, licenses, and request history beside the conversation. Before linking a device, Relay Desk checks the latest ticket, equipment record, and current custodian.",
+      "zh": "我把配發設備、軟體授權與報修紀錄放在對話旁邊。建立關聯前，系統再核對工單、設備資料及目前保管人。"
     },
     "result": {
-      "en": "Staff can trace assigned assets, open tickets, and past replies in the same system. Administrators can also record a hold that restricts changes and transfers for a device.",
-      "zh": "服務台人員能在同一個系統查到配發設備、未結工單與歷次回覆。管理員也可以記錄保留原因，限制設備異動與移轉。"
+      "en": "If a record has changed, the technician can refresh it before proceeding. During Snipe-IT migration, the importer also stops when source or destination data has changed since the reviewed preview.",
+      "zh": "資料有異動時，技術人員可以重新整理後再確認。從 Snipe-IT 移轉時，匯入工具也會核對審查過的預覽內容，若來源或目標資料已變更，就會停止匯入。"
     },
     "limit": {
-      "en": "Each installation serves one organization. The migration covers the tables listed in the import guide. Relay Desk has its own data model and cannot run Snipe-IT plugins.",
-      "zh": "每套系統服務一個組織。資料移轉範圍以匯入指南列出的資料表為準。Relay Desk 使用自己的資料模型，無法執行 Snipe-IT 外掛。"
+      "en": "Each installation serves one organization. The importer supports the tables listed in the migration guide. Snipe-IT plugins cannot run inside Relay Desk.",
+      "zh": "每套系統供一個組織使用。可移轉的資料表以匯入指南為準，原有的 Snipe-IT 外掛無法直接在 Relay Desk 執行。"
     }
   },
   "freedom-platform": {
     "problem": {
-      "en": "A member can select a guild or preview an agent connection before receiving permission to change a shared project. The interface needs to make that distinction clear.",
-      "zh": "會員可以先選公會、預覽代理連線，但不一定有權修改共同專案。介面必須說清楚目前有哪些權限。"
+      "en": "Someone viewing a community profile might assume that a guild title gives them write access. A second source of confusion is an old profile link to a guild that has left the public directory.",
+      "zh": "會員看到公會職稱時，可能以為自己已有寫入權限。另一個問題則是公會已從公開目錄下架，會員資料上卻還留著舊連結。"
     },
     "decision": {
-      "en": "As a contributor to FreeTWAI, I labeled preview features for agent keys, client connections, and sharing credits. I also changed the display of guilds that no longer appear in the public directory.",
-      "zh": "我參與自由工坊開發，在代理金鑰、用戶端連線與分享回饋頁面標明預覽範圍，也調整了公會從公開目錄移除後的顯示方式。"
+      "en": "I marked preview features on the screens for agent keys, client connections, and sharing credits. I also changed how profiles present a guild whose public listing is missing.",
+      "zh": "我在代理金鑰、用戶端連線與分享回饋畫面標明預覽功能，也調整了已下架公會在會員頁的顯示方式。"
     },
     "result": {
-      "en": "Members can still read the saved guild name when a directory entry disappears. The portal displays it as plain text so the reader has no broken link to follow.",
-      "zh": "公會從目錄移除後，會員仍可看到原先儲存的名稱。入口網站改用純文字顯示，避免讀者點進失效的連結。"
+      "en": "Members can see which features are still in preview. A profile retains the saved guild name as plain text when its link would lead to a missing page.",
+      "zh": "會員可以辨認哪些功能仍在預覽。公會下架後，會員頁會保留原本的名稱，移除已失效的連結。"
     },
     "limit": {
-      "en": "The platform is a community project. A guild title or a GitHub name entered in a profile grants no write access. Preview records alone cannot establish that a payment cleared.",
-      "zh": "這是社群共同維護的平臺。公會職稱或自行填寫的 GitHub 帳號都不會授予寫入權限。單憑預覽紀錄也無法確認款項已入帳。"
+      "en": "FreeTWAI maintains the platform as a community project. These display changes leave permission checks intact. A guild title or a GitHub name entered in a profile grants no write access.",
+      "zh": "這是自由工坊共同維護的社群平台。這次修改限於顯示方式，沿用既有權限檢查。公會職稱或自行填寫的 GitHub 帳號都不會授予寫入權限。"
     }
   },
   "ai-security-scanner": {
@@ -117,12 +117,12 @@
       "zh": "我保留每項發現的資料來源，另行標示未完成的檢查。個別工具失敗時，審查人員仍能查閱已完成的結果。"
     },
     "result": {
-      "en": "Reviewers can compare compatible runs, reopen reports, and share an HTML report in English or Traditional Chinese with a record of coverage.",
-      "zh": "審查人員可以比較條件相容的兩次結果、重新開啟報告，並選擇英文或繁體中文匯出附有檢查範圍的 HTML 報告。"
+      "en": "Reviewers can reopen reports, compare results from compatible runs, and share a report that documents which checks finished. Exports are available in English and Traditional Chinese.",
+      "zh": "審查人員能重新開啟報告，比較檢查條件相容的兩次結果，並以英文或繁體中文匯出報告，說明哪些項目已完成檢查。"
     },
     "limit": {
-      "en": "An empty findings list covers only completed checks. People still decide which changes to make and how to verify them.",
-      "zh": "零筆發現只適用於已完成的檢查。後續修改與驗證方式仍需由人員判斷。"
+      "en": "A clean report covers only completed checks. The team still has to decide which findings warrant action and how to verify the changes.",
+      "zh": "報告中沒有發現問題，只代表已完成的檢查沒有異常。後續哪些項目需要處理、如何驗證修改，仍由團隊判斷。"
     }
   },
   "Freedom-VPN": {
@@ -139,8 +139,8 @@
       "zh": "會員可查看每日用量與續約狀態。管理員能分辨連線狀態與實際流量，並按請求編號查閱異動紀錄。"
     },
     "limit": {
-      "en": "The project distributes self-hosted software. In the v1.0.0 automated end-to-end run, 32 scenarios passed and one IPv6 scenario was blocked. Physical devices still require testing.",
-      "zh": "專案提供自架軟體。v1.0.0 自動化端對端測試有 32 個情境通過，另有一個 IPv6 情境因條件不足未完成。實體裝置仍需測試。"
+      "en": "The project distributes software for operators who run their own network. Its automated checks leave member IPv6 and several physical-device scenarios unverified.",
+      "zh": "本專案提供自架網路所需的軟體。現有自動化測試尚未完整涵蓋會員端 IPv6 連線及部分實體裝置的使用情境。"
     }
   },
   "idn-homograph-example": {
@@ -171,8 +171,8 @@
       "zh": "我把起草與審查分派給不同服務，並將來回討論和快照保存在本機。"
     },
     "result": {
-      "en": "Users can compare answers in parallel or choose one of six presets, then replay the exchanges to check how a recommendation changed.",
-      "zh": "使用者可並排比較回答，也可從六組預設流程中選擇一組，事後重播對話，查核建議的演變。"
+      "en": "A reviewer can compare the first draft with later versions and locate the exchange that changed a recommendation.",
+      "zh": "審查者能比較初稿與後續版本，並找出哪一輪討論改變了原本的建議。"
     },
     "limit": {
       "en": "This version focuses on compatibility. Automation depends on the provider’s web interface, and a site change can interrupt a workflow.",
@@ -185,8 +185,8 @@
       "zh": "在分頁間來回搬動提問與回答，容易漏掉一輪討論，或把同一段話送出兩次。"
     },
     "decision": {
-      "en": "I coordinated the tabs through a Chrome side panel and saved each turn’s progress. Recovery preserves the attempt count across service worker restarts.",
-      "zh": "我從 Chrome 側邊面板協調各分頁，逐輪儲存進度。背景服務重新啟動後仍保留原本的嘗試次數。"
+      "en": "I designed the extension to save each turn and its retry count. Contributors also improved connection recovery, message delivery, and the side panel interface.",
+      "zh": "我讓擴充功能逐輪保存討論進度和重試次數。其他貢獻者也協助改善連線復原、訊息傳送與側邊面板操作。"
     },
     "result": {
       "en": "The panel can resume an interrupted run with a maximum of two attempts per turn, including the first send. Users can stop the discussion at any time.",
@@ -221,8 +221,8 @@
       "zh": "構想經過多輪審查需要時間。提案人希望先離開頁面，稍後再回來閱讀完整討論。"
     },
     "decision": {
-      "en": "I saved each session in SQLite and gave the author a link to reopen it. Five model responses per round move the discussion from initial positions to critique and conclusions.",
-      "zh": "我用 SQLite 保存每場討論，提供提案人重開頁面的連結。每輪由五個模型回應，依序提出觀點、互相質疑、整理結論。"
+      "en": "I saved each review in SQLite and gave its author a private return link. Models first state a position, then challenge one another’s assumptions before drawing conclusions.",
+      "zh": "我用 SQLite 保存每場審查，讓提案人透過專屬連結回到討論。模型分別提出觀點，再互相質疑假設、整理結論。"
     },
     "result": {
       "en": "The author can follow the live discussion, download the Traditional Chinese transcript, or receive it by email when mail delivery is configured.",
@@ -279,8 +279,8 @@
       "zh": "我把可下載的工作流程與參考資料分開，在操作介面和素材庫旁列出各自的使用條件。"
     },
     "result": {
-      "en": "The v1.0.0 library lists 248 entries, including 46 downloadable workflows. A static demonstration lets readers explore 107 prepared examples.",
-      "zh": "v1.0.0 資料庫收錄 248 筆項目，包含 46 個可下載的流程。靜態示範提供 107 個預先準備的案例。"
+      "en": "The catalogue distinguishes downloadable workflows from reference material. A creator can inspect each workflow’s dependencies and licensing information before choosing a setup.",
+      "zh": "目錄會標出哪些流程可以下載、哪些只提供參考。創作者可在安裝前確認各流程所需的模型、節點與授權條件。"
     },
     "limit": {
       "en": "The demo simulates progress. Running a workflow requires a separate ComfyUI installation and the models and nodes for that recipe.",
@@ -333,8 +333,8 @@
       "zh": "我透過 TokenTracker 讀取本機紀錄，依日期、服務商與模型分組。陪伴角色也根據這些資料更新。"
     },
     "result": {
-      "en": "The dashboard shows daily trends and totals for the last 7 or 28 days. The command-line edition covers Windows, macOS, and Linux.",
-      "zh": "儀表板顯示每日趨勢，以及最近 7 天或 28 天的合計用量。命令列版支援 Windows、macOS 與 Linux。"
+      "en": "Users can compare daily totals and recent trends across providers. The command-line edition runs on Windows, macOS, and Linux.",
+      "zh": "使用者可以比較不同服務的每日用量和近期趨勢。命令列版支援 Windows、macOS 與 Linux。"
     },
     "limit": {
       "en": "The release candidate offers a Windows desktop app. Remaining quota is an estimate based on local records and the selected plan.",
@@ -369,8 +369,8 @@
       "zh": "我把審查腳本放在 OpenClaw 和 Hermes 之外。Hermes 負責提出建議，另一個程序檢查排程活動。"
     },
     "result": {
-      "en": "An operator can approve high-risk changes and monitor activity from five scheduled jobs without modifying either upstream application.",
-      "zh": "管理員能核准高風險變更、追蹤五項排程的執行狀態，並保留兩個上游程式的原始版本。"
+      "en": "Operators can inspect proposed updates and monitor scheduled activity while keeping the upstream applications intact.",
+      "zh": "管理員可以檢視更新建議、追蹤排程狀態，並保留兩套上游程式的原始版本。"
     },
     "limit": {
       "en": "The template requires an existing Linux installation of OpenClaw. Some policy rules still rely on human review.",
@@ -433,38 +433,38 @@
   },
   "pdf-helper": {
     "problem": {
-      "en": "After removing and reordering pages, a reader needs to check the final sheet order before printing a booklet.",
-      "zh": "移除頁面或重新排序後，讀者需要在列印小冊子之前核對紙張正反面的頁序。"
+      "en": "Scanning a large file twice or binding pages in the wrong order can waste a print run. When a batch fails midway, staff also need to know which files are ready.",
+      "zh": "掃描時重複進紙或裝訂順序出錯，都可能讓整批文件重印。批次處理中途失敗時，還要查清楚哪些檔案已經完成。"
     },
     "decision": {
-      "en": "I separated browser editing from local conversion jobs. Page Studio previews both sides of each sheet before export.",
-      "zh": "我把瀏覽器編輯與本機轉檔工作分開。Page Studio 可以在匯出前預覽每張紙的正反面。"
+      "en": "I added a side-by-side preview of the same page before and after each step. Separate records for each file let users retry unfinished work without starting the entire batch again.",
+      "zh": "我加入逐步預覽，並排顯示同一頁處理前後的差異。系統分別記錄每個檔案的進度，讓使用者只重試尚未完成的部分。"
     },
     "result": {
-      "en": "The release tests used an independent PDF reader to check 24 sheet layouts along with rotations, page text, links, and nested bookmarks.",
-      "zh": "版本測試以另一套 PDF 閱讀器核對 24 種版面，以及頁面旋轉、文字、連結和多層書籤。"
+      "en": "Staff can check page rotation and booklet order before printing. If a batch stops, they can download the finished PDFs and replace the file that failed.",
+      "zh": "使用者可以先確認頁面方向和裝訂順序再列印。批次作業中斷時，可先下載已完成的 PDF，再替換處理失敗的檔案。"
     },
     "limit": {
-      "en": "Booklet and handout modes omit annotations and navigation. Optical character recognition and Office conversion need local dependencies.",
-      "zh": "小冊子與講義模式會略過註解和導覽。文字辨識與 Office 轉檔需要在本機安裝相關工具。"
+      "en": "Browser editing runs on the user’s computer. The installed edition sends files to the operator’s own server for tasks such as optical character recognition. Editable projects can contain the full source PDF, including removed pages.",
+      "zh": "瀏覽器版在使用者電腦上編輯。安裝版執行文字辨識等作業時，會將檔案送往自架伺服器。可編輯的專案檔可能保留完整來源 PDF，包含已移除的頁面。"
     }
   },
   "slides-helper": {
     "problem": {
-      "en": "A required source can disappear during slide revisions. A late layout change can also push text beyond the slide.",
-      "zh": "多次改稿容易漏掉指定素材。最後一次調整版面，也可能讓文字超出投影片範圍。"
+      "en": "When a reviewer changes one figure in an approved presentation, accepting a full replacement can disturb the layout or overwrite earlier edits.",
+      "zh": "審查人員可能只要求修改一個數字。直接替換整份簡報，卻可能改變已核准的版面，或蓋掉先前的修改。"
     },
     "decision": {
-      "en": "I kept source requirements, layout choices, and rehearsal notes with each deck and added checks before final approval.",
-      "zh": "我把素材要求、版面選擇與演練講稿保存在同一份簡報中，定稿前再逐項檢查。"
+      "en": "I kept each original slide beside its proposed revision. The author selects the changes to accept, resolves conflicts, and approves the revised deck before rehearsal.",
+      "zh": "我把原稿和建議稿逐頁並列，讓作者挑選要採用的變更、處理版本衝突，再確認定稿後進入演練。"
     },
     "result": {
-      "en": "Authors can restore earlier slide versions, share visuals between English and Chinese editions, and export a full deck or a single slide.",
-      "zh": "作者可以還原單頁的舊版本，讓中英文版共用圖像，並匯出整份簡報或單張投影片。"
+      "en": "Authors can edit individual text regions, restore a previous version, and export a single slide or the full PowerPoint deck with speaker notes.",
+      "zh": "作者能修改個別文字區域、還原先前版本，並把單頁或整份簡報連同講稿匯出為 PowerPoint 檔案。"
     },
     "limit": {
-      "en": "The core workflow runs without a GPU. Preserving the layout of imported presentations requires additional local tools such as LibreOffice and Poppler.",
-      "zh": "核心流程不需要 GPU。若要保留匯入簡報的原始版面，需在本機另裝 LibreOffice 和 Poppler 等工具。"
+      "en": "Preserving an imported layout requires LibreOffice and Poppler on the local installation. Complex objects can remain part of the background image. Only the selected regions become editable text boxes.",
+      "zh": "本機安裝 LibreOffice 與 Poppler 後才能保留匯入版面。複雜物件可能仍留在底圖，只有選取的區域會轉成可編輯文字方塊。"
     }
   },
   "freeworkshop-issue-assets": {

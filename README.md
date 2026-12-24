@@ -4,7 +4,9 @@
 
 29 bilingual case studies covering 28 public projects and a FreeTWAI collaboration. Reviewed on 24 December 2026.
 
-Each project has a problem, design decision, result, and scope in `kit/cases.json`. The six featured examples pair reader and technical diagrams with source references in `kit/workflows.json`.
+[Career and selected work](https://teddashh.github.io/experience/?lang=en) follows Ted’s work in manufacturing, enterprise IT, cybersecurity and independent software. The home page features Control AI Chat, AI-Intune and Training System.
+
+Each project has a problem, design decision, result, and scope in `kit/cases.json`. Six examples pair reader and technical diagrams with source references in `kit/workflows.json`.
 
 **Live:** https://ted-h-com.github.io/ · **Personal mirror:** https://teddashh.github.io/
 

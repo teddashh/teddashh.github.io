@@ -1,0 +1,296 @@
+{
+  "title": {
+    "en": "Ted Huang · Career and selected work",
+    "zh": "Ted Huang · 職涯與代表案例"
+  },
+  "headline": {
+    "en": "Manufacturing, cybersecurity, and applied AI",
+    "zh": "製造資訊、企業資安與 AI 應用"
+  },
+  "lead": {
+    "en": "At Diamond Wipes, I had to decide which records to carry over when we reimplemented our ERP system. We migrated the general ledger entries back to 2007 so finance could look them up in the new system. In a separate project, the harder decision was what to leave out. We had more than 500 potential performance indicators. We narrowed them to fewer than 100.",
+    "zh": "在 Diamond Wipes 重新導入 ERP 時，我和團隊把一路追溯到 2007 年的總帳明細都留下來，讓財務同仁在新系統裡也能查舊帳。輪到我主導經營分析，最費心的卻是決定哪些數字可以拿掉。我們從 500 多項候選指標中，篩選出不到 100 項。"
+  },
+  "intro": {
+    "en": "Those two decisions still guide my work. I want the person reviewing a result to see what matters and, when a number looks wrong, to be able to trace it back to the underlying record. Today I work in cybersecurity across manufacturing sites and develop AI software independently.",
+    "zh": "這兩個決定，至今仍影響我設計系統的方式。主管看報表，要能一眼看出哪裡需要處理。數字有疑問，負責的人也得查得到原始紀錄。現在我在製造業負責跨廠資安，工作之餘開發 AI 軟體。"
+  },
+  "sections": [
+    {
+      "id": "manufacturing",
+      "era": {
+        "en": "2010 to 2019",
+        "zh": "2010 至 2019"
+      },
+      "title": {
+        "en": "Diamond Wipes International",
+        "zh": "Diamond Wipes International"
+      },
+      "role": {
+        "en": "Chino, California · IT support and systems administration, IT Manager, then Director of Organizational Development / Information Technology",
+        "zh": "美國加州 Chino · 從資訊支援、系統管理與帶領團隊，歷任資訊經理、組織發展與資訊技術總監"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Deciding which requests to take on",
+            "zh": "部門都想先做自己的案子，怎麼排先後？"
+          },
+          "body": {
+            "en": "Early on, my managers taught me to look beyond the request on my desk and plan the sequence of changes with the other departments. Later, as a director, I had to make those calls. If a shortcut saved work for one department at everyone else’s expense, I would turn it down. When a team had already built something useful, I would bring its developers and mine together to make it part of the wider system.",
+            "zh": "剛做資訊工作時，主管提醒我，接到需求先別急著動手，得弄清楚其他部門接下來要做什麼。後來當了總監，換我決定哪些案子該做、先做哪一個。如果一條捷徑只方便了提案的部門，卻讓其他同事更難做事，我會拒絕。碰到部門自己做出有用的工具，我會找原來的開發者和資訊團隊一起規劃，讓這套做法也能接進公司的系統。"
+          },
+          "links": []
+        },
+        {
+          "title": {
+            "en": "IT for a new plant",
+            "zh": "新廠開工前，資訊團隊要準備什麼？"
+          },
+          "body": {
+            "en": "I worked in a warehouse before joining the IT help desk at Diamond Wipes. I moved into systems administration and then began supervising the team. By the time I led IT implementation for a new plant, my responsibilities extended from the network and more than 100 workstations to the systems employees used to enter the building, clock in, and request help. We automated shipping with UPS, FedEx, and USPS. In the warehouse, I led the rollout of wireless barcode scanning so staff could record receipts, picks, and transfers as they handled the goods.",
+            "zh": "加入 Diamond Wipes 以前，我在倉庫工作過。進入資訊部門後，我從服務台做起，逐步接手系統管理和團隊督導。後來主導新廠資訊建置，除了網路和 100 多台工作站，還得考慮一個人從進廠、打卡、報修到出貨會用到哪些系統。團隊把 UPS、FedEx 和 USPS 的出貨作業自動化。我也主導倉庫導入無線條碼，讓同仁收貨、揀貨、移倉時就能掃描品項與儲位，當場更新庫存。"
+          },
+          "links": []
+        },
+        {
+          "title": {
+            "en": "Equipment data and daily production reviews",
+            "zh": "從機台訊號算出每天的設備綜合效率"
+          },
+          "body": {
+            "en": "Our team built a manufacturing execution system called EUMS. We used IDAQ devices to capture production data from more than 100 packaging and filling machines and store it in SQL Server. A shift supervisor could check machine activity while a run was in progress. The system also generated a daily overall equipment effectiveness (OEE) report, replacing manual production reporting.",
+            "zh": "團隊開發了製造執行系統 EUMS，用 IDAQ 資料擷取裝置，把 100 多台包裝機與充填機的生產紀錄即時寫入 SQL Server。當班主管可以查看機台運轉情況，隔天開會則能用系統自動產出的設備綜合效率（OEE）日報檢討前一天的生產表現。原本靠人員填寫的生產報表，改由機台紀錄直接彙整。"
+          },
+          "links": []
+        },
+        {
+          "title": {
+            "en": "Plant-specific production planning",
+            "zh": "不同廠別的用料與製程，怎麼寫進 ERP？"
+          },
+          "body": {
+            "en": "As IT Manager, I led the technical design of our Microsoft Dynamics NAV reimplementation. I worked with the project manager and industrial engineer on how the system should represent each plant’s materials and production steps. We set up site-specific bills of materials and routings, material requirements planning, and lot tracking. We also integrated Magento and Amazon orders and migrated the accounting history.",
+            "zh": "擔任資訊經理時，我主導 Microsoft Dynamics NAV 重新導入的技術設計。我和專案經理、工業工程師一起梳理各廠的用料與加工順序，讓系統能依廠別管理物料清單和製程路線，再據此規劃物料需求、追蹤批號。團隊也把 Magento 和 Amazon 訂單接進 ERP，並完成歷史帳務資料移轉。"
+          },
+          "links": []
+        },
+        {
+          "title": {
+            "en": "Sales, quality, and customer service",
+            "zh": "從業務報價到品管與客訴"
+          },
+          "body": {
+            "en": "I sponsored the Salesforce implementation. Sales staff could follow an opportunity through quotation, contract, and signature. Operators recorded quality checks on tablets, and service staff tracked complaints as cases. My responsibility was to bring the departments together and decide which records each team needed as work changed hands.",
+            "zh": "我是 Salesforce 專案的發起人。業務同仁能從同一個商機查到報價、合約與簽署進度，產線同仁用平板填寫品管紀錄，客服則以個案追蹤客訴。我負責協調參與的部門，釐清工作交給下一個人時，對方需要看到哪些紀錄。"
+          },
+          "links": []
+        },
+        {
+          "title": {
+            "en": "Choosing what executives review",
+            "zh": "決定經營會議該看哪些數字"
+          },
+          "body": {
+            "en": "I led the Domo rollout for finance, operations, sales, HR, marketing, and production. We used SQL and data pipelines to combine records from Dynamics NAV, Salesforce, and internal databases. The team delivered more than 100 dashboards and KPI cards across those departments. In monthly and quarterly reviews, executives could examine downtime and yield alongside on-time delivery, inventory turnover, and gross margin. I also coached an intern on how to translate a manufacturing process into a useful measure.",
+            "zh": "我主導六個部門導入 Domo，涵蓋財務、營運、業務、人資、行銷與生產。團隊用 SQL 整理 Dynamics NAV、Salesforce 和內部資料庫的紀錄，依各部門用途製作合計 100 多份儀表板與指標卡。到了月會、季會，主管可以把停機時間和良率，與準時交貨率、存貨週轉率及毛利率放在一起檢視。我也帶過實習生，從理解製程開始，練習把一道工序轉成可用的績效指標。"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "era": {
+        "en": "2019 to 2020",
+        "zh": "2019 至 2020"
+      },
+      "title": {
+        "en": "Grand Union Inc.",
+        "zh": "聯大國際"
+      },
+      "role": {
+        "en": "Wagyu trading and group orders, followed by sales and consulting",
+        "zh": "和牛貿易與團購營運，後轉業務與顧問"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "When to stop taking orders",
+            "zh": "訂單還在進來，為什麼要提早收單？"
+          },
+          "body": {
+            "en": "After years of building systems for people who sold and shipped products, I joined the team taking the orders. For our 2020 Mother’s Day offer, we planned for 100 sets and accepted orders for 150. We closed the offer early to protect the delivery schedule. I handed over daily operations in September 2020 and moved into sales and consulting.",
+            "zh": "幫業務和倉庫做了幾年系統，這回換我自己跟供應商談品項、算數量、接訂單。2020 年母親節套餐原先規劃 100 份，接到 150 份時，我們決定提早收單，先確保已經答應客戶的貨能準時送到。那年 9 月，我交接日常營運，轉做業務與顧問工作。"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "era": {
+        "en": "Joined August 2021",
+        "zh": "2021 年 8 月到職"
+      },
+      "title": {
+        "en": "Enterprise IT and cybersecurity",
+        "zh": "企業資訊與跨廠資安"
+      },
+      "role": {
+        "en": "Manufacturing · Enterprise IT, then Assistant Manager, Cybersecurity",
+        "zh": "製造業 · 先負責企業資訊系統，現任資安副理"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Moving from IT operations into security",
+            "zh": "從企業資訊轉入資安治理"
+          },
+          "body": {
+            "en": "I joined the enterprise IT team in August 2021. In my first month I worked on a cybersecurity gap assessment. My work grew to include security operations reporting, mobile device management, multifactor authentication, and planning a phased move to cloud telephony.",
+            "zh": "2021 年 8 月加入企業資訊團隊，第一個月就參與資安差距分析。後續工作涵蓋資安營運報表、行動裝置管理、多因素驗證，以及分階段移轉雲端電話系統的規劃。"
+          },
+          "links": []
+        },
+        {
+          "title": {
+            "en": "Reviewing permissions across sites",
+            "zh": "從使用者的工作回推授權範圍"
+          },
+          "body": {
+            "en": "Today I review incidents across sites and assess application permissions in Microsoft Entra ID. A request can make perfect business sense and still grant more access than the task requires. I compare the user’s task with the data the application could read or change, then identify who has authority to approve that access. That distinction between a legitimate request and its scope also informs my work on AI governance.",
+            "zh": "現在我負責跨廠資安事件研判，也審查 Microsoft Entra ID 的應用程式授權。使用者確實有工作需求，程式要求的權限卻可能超出需要。我會先釐清使用者要完成哪件事，再逐項核對程式能讀取、修改哪些資料，以及誰有權核准。後來設計 AI 工具的權限管理時，我也沿用這個做法。"
+          },
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "era": {
+        "en": "2026",
+        "zh": "2026"
+      },
+      "title": {
+        "en": "Independent software and open source",
+        "zh": "獨立開發與開源協作"
+      },
+      "role": {
+        "en": "Selected work in AI governance and enterprise software",
+        "zh": "AI 治理與企業軟體開發"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Control AI Chat · Who can send what?",
+            "zh": "Control AI Chat · 哪些資料能交給模型？"
+          },
+          "body": {
+            "en": "I designed a self-hosted chat service where groups have different model permissions and budgets. For browser chats, the service checks a prompt and reserves the estimated cost before contacting a provider. It checks the reply again before display. A reviewer can trace the policy decision and the charge, even when the user closes the browser mid-answer.",
+            "zh": "我把群組可用的模型和費用上限納入自架對話服務。使用者在瀏覽器提問時，系統先依規則檢查內容、預留費用，再把獲准的文字送給模型供應商。回答顯示前還會再檢查一次。即使使用者中途關閉瀏覽器，審查人員仍可查核處理紀錄與費用。"
+          },
+          "links": [
+            "Control-AI-Chat"
+          ]
+        },
+        {
+          "title": {
+            "en": "AI-Intune · What actually changed?",
+            "zh": "AI-Intune · 部署結束後，電腦真的更新了嗎？"
+          },
+          "body": {
+            "en": "I separated the settings assigned to a machine from what its agent reports. The management server compares the two. For software rollouts, a verifier on another host checks the result independently. An operator can inspect both reports before extending a rollout to more machines. Linux is the primary deployment platform. The macOS and Windows workflows have been tested in continuous integration.",
+            "zh": "我把管理端指派的設定與裝置實際回報的設定分開保存，再由管理端逐一比對。部署軟體時，另由一台主機獨立驗證結果。管理員可以同時看到安裝程式的紀錄與驗證結果，再決定是否擴大部署。主要部署環境為 Linux，macOS 與 Windows 流程則經持續整合測試。"
+          },
+          "links": [
+            "AI-Intune"
+          ]
+        },
+        {
+          "title": {
+            "en": "Training System · Can someone apply the rule?",
+            "zh": "Training System · 換一張工單，還能做出正確判斷嗎？"
+          },
+          "body": {
+            "en": "I designed a simulated handoff around an order for 120 units and a cart holding 108. Learners check the batch records and decide what the next shift can release. The exam presents a different order with holds and rework. The system records SCORM course completion separately from the exam score so supervisors can distinguish participation from performance.",
+            "zh": "我設計了一個模擬交班案例。工單寫著 120 件，推車上只有 108 件。學員得查批號、判斷哪些貨能放行。考試時改用另一張工單，加上暫停放行與重工的情況。系統分開記錄 SCORM 課程完成狀態和考試成績，讓主管看得出學員有沒有把規則用在新情境中。"
+          },
+          "links": [
+            "Training-System"
+          ]
+        },
+        {
+          "title": {
+            "en": "FreeTWAI · Contributing to a shared platform",
+            "zh": "自由工坊 · 共同維護社群平台"
+          },
+          "body": {
+            "en": "I contribute to Freedom Platform, review and merge changes, and help publish releases. One of my changes made preview permissions explicit so a member trying an agent connection could see which actions still needed authorization.",
+            "zh": "我參與 Freedom Platform 的開發、審查、合併與版本發布。其中一項修改是標清楚代理程式連線的預覽範圍，讓會員知道哪些動作仍需要取得授權。"
+          },
+          "links": [
+            "freedom-platform"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "era": {
+        "en": "",
+        "zh": ""
+      },
+      "title": {
+        "en": "Early engineering and graduate work",
+        "zh": "資訊工程與碩士專題"
+      },
+      "role": {
+        "en": "Computer science and information systems",
+        "zh": "從校園社群到資訊系統研究所"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "A live service with volunteer developers",
+            "zh": "從《失落的國度》學會維護一個長期運作的系統"
+          },
+          "body": {
+            "en": "While studying computer science and information engineering at National Central University in Taiwan, I wrote LPC code for Doom of the Lost Kingdom, a multiplayer text game. I designed a Lunar New Year event that drew 100 to 200 simultaneous players and at one point led seven to eight volunteer developers. When the FreeBSD server failed, we rebuilt the service on Ubuntu. I went on to administer the server. A change to a shared function could affect everyone online, so we reviewed changes with peers before release.",
+            "zh": "在國立中央大學資訊工程學系念書時，我用 LPC 為多人文字遊戲《失落的國度》寫程式，設計過一、兩百人同時參加的春節活動，也曾帶七、八位志工一起開發。原來的 FreeBSD 主機故障後，我和夥伴把服務搬到 Ubuntu，後來由我直接管伺服器。共用函式一改，線上的玩家都可能受影響。我們把修改公告在討論板上，請同儕和導師審查。"
+          },
+          "links": []
+        },
+        {
+          "title": {
+            "en": "A browser assistant and the limits of retrieval",
+            "zh": "瀏覽器助理與人工接手的時機"
+          },
+          "body": {
+            "en": "For my M.S. in Computer Information Systems at Florida Institute of Technology (2009 to 2010), I built a browser toolbar that handled queries across YouTube, ESPN, and Google. I proposed routing unanswered requests to a person. Today I approach a related question from the reader’s side. In the AI-Sister desktop preview, readers can open the record behind an individual sentence and decide whether the evidence supports the answer.",
+            "zh": "在佛羅里達理工學院攻讀電腦資訊系統碩士期間（2009 至 2010 年），我的畢業專題實作了一個能查詢 YouTube、ESPN 和 Google 的瀏覽器工具列。對於程式答不出來的問題，我另外提出轉交人員處理的構想。多年後，我在 AI-Sister 桌面預覽版裡處理了另一個問題。讀者要怎麼驗證答案？使用者可以逐句打開引用的原始紀錄，自行判斷回答是否有根據。"
+          },
+          "links": [
+            "AI-Sister"
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "href": "https://www.ted-h.com/zh_TW/blog/my-thoughts-1/2026-im-coming-back-to-code-19",
+      "label": {
+        "en": "My return to programming, from a MUD to AI agents (Chinese)",
+        "zh": "2026，我要回來寫程式了"
+      }
+    },
+    {
+      "href": "https://www.ted-h.com/blog/my-thoughts-1/does-your-company-have-a-management-policy-for-ai-yet-121",
+      "label": {
+        "en": "Does Your Company Have a Management Policy for AI Yet?",
+        "zh": "你的公司有 AI 管理政策嗎？（英文）"
+      }
+    }
+  ]
+}

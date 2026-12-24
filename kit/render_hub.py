@@ -34,6 +34,7 @@ from pathlib import Path
 KIT = Path(__file__).resolve().parent
 sys.path.insert(0, str(KIT))
 
+import experience
 import case_pages as C
 import render as R  # noqa: E402
 
@@ -85,6 +86,9 @@ def validate(hub: dict) -> list[str]:
             problems.append(f"moved: {repo!r} must be owner/name")
         elif name in seen:
             problems.append(f"moved: {name} is in the directory, set its repo instead")
+    for slug in hub.get("selected", []):
+        if slug not in seen:
+            problems.append(f"selected project {slug} is missing")
     problems.extend(R.validate_flows(hub))
     return problems
 
@@ -171,7 +175,6 @@ def render_card(project: dict) -> str:
         f'<div class="project-head"><img src="tiles/{R.href(slug)}.svg" alt="" width="44" height="44" loading="lazy">'
         f'<div><h3>{per_lang_link(urls, name)}</h3>{status_html}</div></div>'
         f'{R.bi(project["line"], "p")}'
-        f'<div class="project-stack">{R.inline(project["stack"])}</div>'
         f'<div class="project-links">{"".join(links)}</div>'
         f"</article>"
     )
@@ -230,20 +233,22 @@ def render_hub(hub: dict) -> str:
 
     parts = [
         f'<section class="hero" id="top"><div class="hero-copy">'
-        f'<img class="portrait" width="116" height="116" alt="" src="ted-huang.png">'
-        f'<h1>{R.bi(hero["eyebrow"])}</h1>'
-        f'{R.bi(fill(hero["headline"]), "p", "headline")}{R.bi(fill(hero["lede"]), "p")}'
+        f'<div class="eyebrow">{R.bi(hero["eyebrow"])}</div>'
+        f'{R.bi(fill(hero["headline"]), "h1")}{R.bi(fill(hero["lede"]), "p")}'
         f'<div class="button-row">{buttons}</div>'
         + (f'<div class="hero-notes">{notes}</div>' if notes else "")
         + f"</div>{visual_html}</section>"
     ]
 
-    selected = {p["slug"]: p for group in groups for p in group["projects"]}
-    featured = "".join(R.anchor({"href": C.route(slug), "label": {
-        "en": selected[slug]["name"], "zh": selected[slug].get("name_zh", selected[slug]["name"])}}, "pick")
-        for slug in C.MODELS if slug in selected)
-    if featured:
-        parts.append(f'<section class="featured"><h2>{C.bi("Featured projects", "代表作品")}</h2>{featured}</section>')
+    projects = {p["slug"]: p for group in groups for p in group["projects"]}
+    selected = hub.get("selected", [])
+    if selected:
+        featured = "".join(
+            f'<div>{R.anchor({"href": C.route(slug), "label": projects[slug]["name"] + " →"}, "pick")}'
+            f'{R.bi(projects[slug]["line"], "p")}</div>' for slug in selected)
+        parts.append(f'<section class="section featured" id="selected">'
+                     f'<h2>{C.bi("Selected software", "軟體選作")}</h2>'
+                     f'<div class="project-grid">{featured}</div></section>')
 
     stats = [dict(s, value=fill(s["value"])) for s in hub.get("stats", [])]
     if stats:
@@ -265,11 +270,13 @@ def render_hub(hub: dict) -> str:
     about = hub.get("about")
     if about:
         quote = R.bi(about["quote"], "blockquote", "quote") if about.get("quote") else ""
-        parts.append(
+        parts.insert(1,
             f'<section class="band" id="about"><div class="section problem-grid"><div>'
             f'<div class="section-kicker">{R.bi(about["kicker"])}</div>'
             f'{R.bi(about["title"], "h2")}'
             + "".join(R.bi(p, "p") for p in about["body"])
+            + R.anchor({"href": {"en":"/experience/?lang=en#manufacturing","zh":"/experience/?lang=zh-TW#manufacturing"},
+                        "label": {"en":"Manufacturing experience →","zh":"製造業經歷 →"}})
             + f"</div>{quote}</div></section>"
         )
 
@@ -483,7 +490,6 @@ def main(argv: list[str]) -> int:
         css += GROUP_FLOW_CSS
     css += (KIT / "professional.css").read_text(encoding="utf-8")
     (site / "styles.css").write_text(css, encoding="utf-8")
-    shutil.copyfile(KIT / "ted-huang.png", site / "ted-huang.png")
     shutil.copyfile(KIT / "lang.js", site / "lang.js")
     shutil.copyfile(KIT / "app.js", site / "app.js")
     if hub.get("flows"):
@@ -501,7 +507,10 @@ def main(argv: list[str]) -> int:
     (site / "logo.svg").write_text(R.logo_svg(hub["mark"], pal, 48), encoding="utf-8")
     (site / "favicon.svg").write_text(R.logo_svg(hub["mark"], pal, 64), encoding="utf-8")
     (site / ".nojekyll").write_text("", encoding="utf-8")
-    urls = [HUB_URL]
+    (site / "experience").mkdir()
+    career = experience.career(SITE_ROOT, CSP, {p["slug"]: p for g in hub["groups"] for p in g["projects"]})
+    (site / "experience" / "index.html").write_text(career, encoding="utf-8")
+    urls = [HUB_URL, HUB_URL + "experience/"]
     for group in hub["groups"]:
         for project in group["projects"]:
             ppal = R.palette_of({"palette": project["palette"]})
