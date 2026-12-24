@@ -2,7 +2,9 @@
 
 **English** · [繁體中文](README.zh-TW.md)
 
-The directory of Ted Huang's 23 original public projects, with current scope, status and links, reviewed on 23 October 2026.
+29 bilingual case studies covering 28 public projects and a FreeTWAI collaboration. Reviewed on 24 December 2026.
+
+Each project has a problem, design decision, result, and scope in `kit/cases.json`. The six featured examples pair reader and technical diagrams with source references in `kit/workflows.json`.
 
 **Live:** https://ted-h-com.github.io/ · **Personal mirror:** https://teddashh.github.io/
 

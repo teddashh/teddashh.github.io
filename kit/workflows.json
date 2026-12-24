@@ -1,0 +1,300 @@
+{
+  "Training-System": {
+    "source": "https://github.com/teddashh/Training-System/blob/d780bd5721a4da9a36d996f3f4717e249ade173a/README.md#L5-L38",
+    "title": {
+      "en": "What does a passing score tell you?",
+      "zh": "怎樣分辨完課和通過考試？"
+    },
+    "reader": [
+      {
+        "en": "Complete the lessons",
+        "zh": "完成課程"
+      },
+      {
+        "en": "Read the exam rules",
+        "zh": "查閱考試規則"
+      },
+      {
+        "en": "Solve a new case",
+        "zh": "作答另一個案例"
+      },
+      {
+        "en": "Check the result",
+        "zh": "查詢考試結果"
+      }
+    ],
+    "engineering": [
+      {
+        "en": "SCORM 2004 lessons",
+        "zh": "SCORM 2004 教材"
+      },
+      {
+        "en": "Complete course",
+        "zh": "完成課程"
+      },
+      {
+        "en": "Save and close",
+        "zh": "儲存並關閉"
+      },
+      {
+        "en": "Linked exam",
+        "zh": "連結的考試"
+      },
+      {
+        "en": "Separate score",
+        "zh": "獨立成績"
+      }
+    ],
+    "limit": {
+      "en": "This example uses a linked exam. Guided practice is optional and ungraded. The demo uses synthetic records.",
+      "zh": "此例採用與課程連結的考試。引導練習可自由選做，不計分。示範採用模擬資料。"
+    }
+  },
+  "Control-AI-Chat": {
+    "source": "https://github.com/TED-H-com/Control-AI-Chat/blob/d9ad55300e24076f28ad59a5f3840eeb59a06cb3/README.md#L19-L37",
+    "title": {
+      "en": "What happens to an allowed chat request?",
+      "zh": "一則允許送出的訊息會經過哪些檢查？"
+    },
+    "reader": [
+      {
+        "en": "Check the question",
+        "zh": "檢查提問"
+      },
+      {
+        "en": "Reserve budget",
+        "zh": "預留額度"
+      },
+      {
+        "en": "Ask the provider",
+        "zh": "向模型服務商提問"
+      },
+      {
+        "en": "Check the reply",
+        "zh": "檢查回覆"
+      },
+      {
+        "en": "Show the reply",
+        "zh": "顯示回覆"
+      }
+    ],
+    "engineering": [
+      {
+        "en": "Browser",
+        "zh": "瀏覽器"
+      },
+      {
+        "en": "Pre-flight gate",
+        "zh": "送出前檢查"
+      },
+      {
+        "en": "Budget reservation",
+        "zh": "預留預算"
+      },
+      {
+        "en": "Provider API",
+        "zh": "服務商 API"
+      },
+      {
+        "en": "Post-flight gate",
+        "zh": "收到回覆後檢查"
+      },
+      {
+        "en": "User",
+        "zh": "使用者"
+      }
+    ],
+    "limit": {
+      "en": "This path covers browser chat when both checks allow delivery. Policy can block a message or require approval. The provider receives the allowed input.",
+      "zh": "圖示為瀏覽器聊天且兩次檢查均放行的路徑。政策可阻擋訊息或要求核准。服務商會收到放行的內容。"
+    }
+  },
+  "AI-Sister": {
+    "source": "https://github.com/TED-H-com/AI-Sister/blob/a7a601668c7052a584091b210b350206f77f9bdf/README.md#L24-L32",
+    "title": {
+      "en": "How can I check an answer against my work?",
+      "zh": "如何回頭核對回答的出處？"
+    },
+    "reader": [
+      {
+        "en": "Ask a question",
+        "zh": "提出問題"
+      },
+      {
+        "en": "Search local records",
+        "zh": "搜尋本機紀錄"
+      },
+      {
+        "en": "Answer with sources",
+        "zh": "附上回答出處"
+      },
+      {
+        "en": "Open the evidence",
+        "zh": "開啟原始紀錄"
+      }
+    ],
+    "engineering": [
+      {
+        "en": "Opted-in CLI",
+        "zh": "已同意的 CLI"
+      },
+      {
+        "en": "Plan queries",
+        "zh": "規劃查詢"
+      },
+      {
+        "en": "Local retrieval",
+        "zh": "本機檢索"
+      },
+      {
+        "en": "Text and sources to CLI",
+        "zh": "送出文字與出處"
+      },
+      {
+        "en": "Cited answer",
+        "zh": "逐句標示出處"
+      }
+    ],
+    "limit": {
+      "en": "This example assumes consent and a search hit. The selected CLI receives matching text and sources. A citation lets you check the claim, but cannot establish its accuracy.",
+      "zh": "此例已取得同意且查到紀錄。選用的 CLI 會收到符合的文字和出處。引用方便核對，答案正確與否仍需判斷。"
+    }
+  },
+  "helpdesk-system": {
+    "source": "https://github.com/teddashh/helpdesk-system/blob/41c7092a0a2ecc24629760088e70749505cac0d4/README.md#L5-L42",
+    "title": {
+      "en": "Where does a laptop repair conversation go?",
+      "zh": "從哪裡找回筆電的報修對話？"
+    },
+    "reader": [
+      {
+        "en": "Choose the laptop",
+        "zh": "選取已配發的筆電"
+      },
+      {
+        "en": "Open a ticket",
+        "zh": "建立工單"
+      },
+      {
+        "en": "Reply to the owner",
+        "zh": "回覆使用者"
+      },
+      {
+        "en": "Revisit the history",
+        "zh": "回查設備歷程"
+      }
+    ],
+    "engineering": [
+      {
+        "en": "Assigned asset",
+        "zh": "已配發資產"
+      },
+      {
+        "en": "Linked ticket",
+        "zh": "關聯工單"
+      },
+      {
+        "en": "Agent reply",
+        "zh": "客服人員回覆"
+      },
+      {
+        "en": "Asset history",
+        "zh": "資產歷程"
+      }
+    ],
+    "limit": {
+      "en": "This example follows a ticket linked to a device. It does not measure response time or demonstrate a completed repair.",
+      "zh": "此例只追蹤已關聯設備的工單，未衡量回覆時間，也無法據此認定維修已完成。"
+    }
+  },
+  "AI-Intune": {
+    "source": "https://github.com/TED-H-com/AI-Intune/blob/c5d7335ac0df39b3523be9022696de4eb747b42a/README.md#L26-L38",
+    "title": {
+      "en": "How do operators confirm a settings change?",
+      "zh": "管理員如何確認設定已套用？"
+    },
+    "reader": [
+      {
+        "en": "Assign settings",
+        "zh": "指派設定"
+      },
+      {
+        "en": "Receive the device report",
+        "zh": "接收裝置回報"
+      },
+      {
+        "en": "Compare the values",
+        "zh": "比對設定摘要"
+      },
+      {
+        "en": "Mark as applied on match",
+        "zh": "一致才列為已套用"
+      }
+    ],
+    "engineering": [
+      {
+        "en": "Versioned policy",
+        "zh": "版本化政策"
+      },
+      {
+        "en": "Target device",
+        "zh": "目標裝置"
+      },
+      {
+        "en": "Agent reports digest",
+        "zh": "代理程式回報摘要"
+      },
+      {
+        "en": "Compare with Hub digest",
+        "zh": "比對管理中心的摘要"
+      },
+      {
+        "en": "Applied on match",
+        "zh": "相符才算套用"
+      }
+    ],
+    "limit": {
+      "en": "The check covers the reported configuration. Promotion to stable has a separate verification step on another host.",
+      "zh": "這項比對只確認回報的設定。升為穩定版另需由其他主機驗證。"
+    }
+  },
+  "freedom-platform": {
+    "source": "https://github.com/FreeTWAI/freedom-platform/blob/95e70dca869a442bdcd7f5dda9a3ebf2503e60da/README.md#L11-L19",
+    "title": {
+      "en": "How does a member start contributing?",
+      "zh": "會員怎麼開始參與公會？"
+    },
+    "reader": [
+      {
+        "en": "Choose a guild",
+        "zh": "選擇公會"
+      },
+      {
+        "en": "Get its guide",
+        "zh": "領取技能書"
+      },
+      {
+        "en": "Join a project",
+        "zh": "參與共創"
+      }
+    ],
+    "engineering": [
+      {
+        "en": "Primary guild",
+        "zh": "主要公會"
+      },
+      {
+        "en": "Repository skill guide",
+        "zh": "Repo 技能書"
+      },
+      {
+        "en": "Shared work",
+        "zh": "協作成果"
+      }
+    ],
+    "limit": {
+      "en": "One possible member journey. The positioning quiz can wait. Guild roles alone grant no write access, and preview records do not establish payment settlement.",
+      "zh": "這是其中一種參與方式。定位測驗可以稍後再做。公會職稱本身不授予寫入權，預覽紀錄也無法證明已完成收款。"
+    }
+  }
+}

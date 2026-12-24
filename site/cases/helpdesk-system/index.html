@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-title-en="Relay Desk · Ted Huang" data-title-zh="Relay Desk · Ted Huang"
+ data-desc-en="Support staff open a ticket from an assigned laptop, reply to its user, and find that conversation in the asset history. Relay Desk also imports inventory from Snipe-IT." data-desc-zh="服務台人員可以從已配發的筆電建立工單、回覆使用者，日後再從設備履歷查到對話。也可匯入 Snipe-IT 的資產資料。">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Relay Desk · Ted Huang</title>
+<meta name="description" content="Support staff open a ticket from an assigned laptop, reply to its user, and find that conversation in the asset history. Relay Desk also imports inventory from Snipe-IT.">
+<link rel="canonical" href="https://teddashh.github.io/cases/helpdesk-system/">
+<link rel="alternate" hreflang="en" href="https://teddashh.github.io/cases/helpdesk-system/?lang=en">
+<link rel="alternate" hreflang="zh-Hant" href="https://teddashh.github.io/cases/helpdesk-system/?lang=zh-TW">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<script src="/lang.js"></script><script src="/app.js" defer></script>
+</head>
+<body class="study">
+<header class="site-header"><div class="header-inner">
+<a href="/" class="brand"><img src="/logo.svg" width="36" height="36" alt="">Ted Huang</a>
+<div class="language-switch" role="group" aria-label="Language / 語言"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="zh" aria-pressed="false">繁中</button></div>
+</div></header>
+<main>
+<nav><a class="lang-en" href="/?lang=en#p-helpdesk-system">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-helpdesk-system">← 專案目錄</a></nav>
+<article>
+<header><img src="/tiles/helpdesk-system.svg" width="54" height="54" alt="">
+<div class="byline"><span class="lang-en">Enterprise IT</span><span class="lang-zh" lang="zh-Hant">企業 IT</span> · <span class="lang-en">Active</span><span class="lang-zh" lang="zh-Hant">持續開發</span></div>
+<h1 class="lang-en">Relay Desk</h1><h1 class="lang-zh" lang="zh-Hant">Relay Desk</h1><p class="lang-en">Support staff open a ticket from an assigned laptop, reply to its user, and find that conversation in the asset history. Relay Desk also imports inventory from Snipe-IT.</p><p class="lang-zh" lang="zh-Hant">服務台人員可以從已配發的筆電建立工單、回覆使用者，日後再從設備履歷查到對話。也可匯入 Snipe-IT 的資產資料。</p>
+<div class="button-row"><a class="lang-en button button-primary" href="https://teddashh.github.io/helpdesk-system/">Project site</a><a class="lang-zh button button-primary" lang="zh-Hant" href="https://teddashh.github.io/helpdesk-system/">專案網站</a><a class="button button-secondary" href="https://github.com/teddashh/helpdesk-system">GitHub ↗</a></div></header>
+<section><h2><span class="lang-en">The problem</span><span class="lang-zh" lang="zh-Hant">問題</span></h2><p class="lang-en">When a laptop changes hands, searching for the current user can miss earlier repairs. Moving inventory into a new system creates a second question about who may access those records.</p><p class="lang-zh" lang="zh-Hant">筆電換人使用後，只查現任使用者可能找不到過去的報修紀錄。移轉資產資料時，還要釐清誰能查看紀錄。</p></section><section><h2><span class="lang-en">Design decision</span><span class="lang-zh" lang="zh-Hant">設計取捨</span></h2><p class="lang-en">I linked support conversations to devices and kept equipment assignments separate from sign-in rights. An administrator can preview an inventory import on a restored Snipe-IT snapshot.</p><p class="lang-zh" lang="zh-Hant">我把報修對話連到設備，將設備領用紀錄和登入權限分開。管理員可先用還原的 Snipe-IT 資料快照預覽匯入結果。</p></section><figure class="scenario">
+    <h2 class="lang-en">Where does a laptop repair conversation go?</h2><h2 class="lang-zh" lang="zh-Hant">從哪裡找回筆電的報修對話？</h2>
+    <ol class="chain"><li><span class="lang-en">Choose the laptop</span><span class="lang-zh" lang="zh-Hant">選取已配發的筆電</span></li><li><span class="lang-en">Open a ticket</span><span class="lang-zh" lang="zh-Hant">建立工單</span></li><li><span class="lang-en">Reply to the owner</span><span class="lang-zh" lang="zh-Hant">回覆使用者</span></li><li><span class="lang-en">Revisit the history</span><span class="lang-zh" lang="zh-Hant">回查設備歷程</span></li></ol>
+    <figcaption><span class="lang-en">This example follows a ticket linked to a device. It does not measure response time or demonstrate a completed repair.</span><span class="lang-zh" lang="zh-Hant">此例只追蹤已關聯設備的工單，未衡量回覆時間，也無法據此認定維修已完成。</span></figcaption>
+    <details><summary><span class="lang-en">Technical steps and source</span><span class="lang-zh" lang="zh-Hant">技術流程與出處</span></summary>
+    <ol class="chain"><li><span class="lang-en">Assigned asset</span><span class="lang-zh" lang="zh-Hant">已配發資產</span></li><li><span class="lang-en">Linked ticket</span><span class="lang-zh" lang="zh-Hant">關聯工單</span></li><li><span class="lang-en">Agent reply</span><span class="lang-zh" lang="zh-Hant">客服人員回覆</span></li><li><span class="lang-en">Asset history</span><span class="lang-zh" lang="zh-Hant">資產歷程</span></li></ol><a class="evidence" href="https://github.com/teddashh/helpdesk-system/blob/41c7092a0a2ecc24629760088e70749505cac0d4/README.md#L5-L42"><span class="lang-en">Workflow source</span><span class="lang-zh" lang="zh-Hant">流程依據</span> ↗</a></details>
+    </figure><section><h2><span class="lang-en">What works today</span><span class="lang-zh" lang="zh-Hant">實作成果</span></h2><p class="lang-en">Staff can trace assigned assets, open tickets, and past replies in the same system. Administrators can also record a hold that restricts changes and transfers for a device.</p><p class="lang-zh" lang="zh-Hant">服務台人員能在同一個系統查到配發設備、未結工單與歷次回覆。管理員也可以記錄保留原因，限制設備異動與移轉。</p></section><section><h2><span class="lang-en">Scope and limits</span><span class="lang-zh" lang="zh-Hant">適用範圍與限制</span></h2><p class="lang-en">Each installation serves one organization. The migration covers the tables listed in the import guide. Relay Desk has its own data model and cannot run Snipe-IT plugins.</p><p class="lang-zh" lang="zh-Hant">每套系統服務一個組織。資料移轉範圍以匯入指南列出的資料表為準。Relay Desk 使用自己的資料模型，無法執行 Snipe-IT 外掛。</p></section>
+<footer><strong><span class="lang-en">Technology</span><span class="lang-zh" lang="zh-Hant">技術</span></strong><p>TypeScript · PostgreSQL · Redis · Docker</p>
+<small><span class="lang-en">Reviewed</span><span class="lang-zh" lang="zh-Hant">資料校對</span> 2026-12-24 · teddashh/helpdesk-system</small></footer>
+</article>
+<nav><a class="lang-en" href="/?lang=en#p-helpdesk-system">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-helpdesk-system">← 專案目錄</a><a class="lang-en" href="/cases/ai-security-scanner/?lang=en">Next · ai-security-scanner →</a><a class="lang-zh" lang="zh-Hant" href="/cases/ai-security-scanner/?lang=zh-TW">下一篇 · ai-security-scanner →</a></nav>
+</main></body></html>

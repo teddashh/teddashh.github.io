@@ -34,6 +34,7 @@ from pathlib import Path
 KIT = Path(__file__).resolve().parent
 sys.path.insert(0, str(KIT))
 
+import case_pages as C
 import render as R  # noqa: E402
 
 SITE_ROOT = R.SITE_ROOT
@@ -64,6 +65,8 @@ def validate(hub: dict) -> list[str]:
     for group in hub.get("groups", []):
         for project in group.get("projects", []):
             slug = project.get("slug")
+            if not slug or not REPO_PART.fullmatch(slug) or slug in (".", ".."):
+                problems.append(f"invalid slug: {slug}")
             if slug in seen:
                 problems.append(f"duplicate project {slug}")
             seen.add(slug)
@@ -153,11 +156,13 @@ def per_lang_link(urls: dict, label: dict, cls: str = "") -> str:
 def render_card(project: dict) -> str:
     """Renders the HTML for an individual project tile on the hub page."""
     slug = project["slug"]
-    urls = project_pages(project)
+    urls = C.route(slug)
     status = project["status"]
     status_html = R.bi(STATUS[status], "span", f"project-status{' is-active' if status == 'active' else ''}")
     name = {"en": project["name"], "zh": project.get("name_zh", project["name"])}
     links = [per_lang_link(urls, {"en": "Project page →", "zh": "專案介紹 →"})]
+    if "/cases/" not in project_pages(project)["en"]:
+        links.append(per_lang_link(project_pages(project), {"en": "Project site", "zh": "專案網站"}))
     links.append(f'<a href="https://github.com/{project_repo(project)}">GitHub</a>')
     for link in project.get("links", []):
         links.append(R.anchor(link))
@@ -173,13 +178,12 @@ def render_card(project: dict) -> str:
 
 
 def render_group_flow(flow: dict) -> str:
-    """A diagram that opens a project group: drawn in the group's band, above its heading,
-    with a short rule between the diagram and the projects."""
+    """Introduce a group with a scenario and a link to the version reviewed."""
     return (
         f'<div class="section group-flow" id="{html.escape(flow["id"])}">'
         f'{R.heading({"title": flow["heading"], "intro": flow["intro"]})}'
         f'{R.render_flow_figure(flow, "en")}{R.render_flow_figure(flow, "zh")}'
-        f'<hr class="group-rule"></div>'
+        f'{C.source(flow.get("project"))}</div>'
     )
 
 
@@ -207,9 +211,9 @@ def render_hub(hub: dict) -> str:
 
     # hero visual: one row per group with its project count
     stack_cards = "".join(
-        f'<div class="stack-card"><span class="stack-icon">{i:02d}</span>'
+        f'<a class="stack-card" href="#{g["id"]}"><span class="stack-icon">{i:02d}</span>'
         f'<span>{R.bi(g["title_short"], "strong")}<small>{R.bi(g["summary"])}</small></span>'
-        f'<span class="stack-status">{len(g["projects"])}</span></div>'
+        f'<span class="stack-status">{len(g["projects"])}</span></a>'
         for i, g in enumerate(groups, 1)
     )
     visual_html = (
@@ -226,12 +230,20 @@ def render_hub(hub: dict) -> str:
 
     parts = [
         f'<section class="hero" id="top"><div class="hero-copy">'
-        f'<div class="eyebrow">{R.bi(hero["eyebrow"])}</div>'
-        f'{R.bi(fill(hero["headline"]), "h1")}{R.bi(fill(hero["lede"]), "p")}'
+        f'<img class="portrait" width="116" height="116" alt="" src="ted-huang.png">'
+        f'<h1>{R.bi(hero["eyebrow"])}</h1>'
+        f'{R.bi(fill(hero["headline"]), "p", "headline")}{R.bi(fill(hero["lede"]), "p")}'
         f'<div class="button-row">{buttons}</div>'
         + (f'<div class="hero-notes">{notes}</div>' if notes else "")
         + f"</div>{visual_html}</section>"
     ]
+
+    selected = {p["slug"]: p for group in groups for p in group["projects"]}
+    featured = "".join(R.anchor({"href": C.route(slug), "label": {
+        "en": selected[slug]["name"], "zh": selected[slug].get("name_zh", selected[slug]["name"])}}, "pick")
+        for slug in C.MODELS if slug in selected)
+    if featured:
+        parts.append(f'<section class="featured"><h2>{C.bi("Featured projects", "代表作品")}</h2>{featured}</section>')
 
     stats = [dict(s, value=fill(s["value"])) for s in hub.get("stats", [])]
     if stats:
@@ -271,7 +283,7 @@ def render_hub(hub: dict) -> str:
         "description": desc_en,
         "author": {"@type": "Person", "name": "Ted Huang", "url": "https://www.ted-h.com"},
         "hasPart": [
-            {"@type": "SoftwareSourceCode", "name": p["name"], "url": absolute(project_pages(p)["en"]),
+            {"@type": "SoftwareSourceCode", "name": p["name"], "url": HUB_URL + "cases/" + p["slug"] + "/",
              "codeRepository": f"https://github.com/{project_repo(p)}"}
             for g in groups for p in g["projects"]
         ],
@@ -406,7 +418,6 @@ PAGES_WORKFLOW = R.PAGES_WORKFLOW
 # Appended to styles.css only when a flow opens a project group.
 GROUP_FLOW_CSS = """
 /* A diagram that opens a project group sits in the group's band, above its
-   heading, with a short rule between the diagram and the projects. */
 .group-flow { padding-bottom: 0; }
 .group-flow + .group { padding-top: 0; }
 
@@ -446,6 +457,15 @@ def main(argv: list[str]) -> int:
         for p in problems:
             print("  -", p)
         return 1
+    cases = json.loads((KIT / "cases.json").read_text(encoding="utf-8"))
+    for group in hub["groups"]:
+        for p in group["projects"]:
+            slug = p["slug"]
+            for key in C.FIELDS:
+                pair = cases.get(slug, {}).get(key, {})
+                if not R.is_bi(pair) or not all(pair[lang].strip() for lang in ("en", "zh")):
+                    print(f"cases.json: {slug} needs bilingual {key}")
+                    return 1
     page = render_hub(hub)
     if check_only:
         print("hub.json: ok (check only)")
@@ -461,7 +481,9 @@ def main(argv: list[str]) -> int:
         css += R.flow_map(pal)
     if any(isinstance(flow, dict) and flow.get("group") for flow in hub.get("flows") or []):
         css += GROUP_FLOW_CSS
+    css += (KIT / "professional.css").read_text(encoding="utf-8")
     (site / "styles.css").write_text(css, encoding="utf-8")
+    shutil.copyfile(KIT / "ted-huang.png", site / "ted-huang.png")
     shutil.copyfile(KIT / "lang.js", site / "lang.js")
     shutil.copyfile(KIT / "app.js", site / "app.js")
     if hub.get("flows"):
@@ -484,6 +506,13 @@ def main(argv: list[str]) -> int:
         for project in group["projects"]:
             ppal = R.palette_of({"palette": project["palette"]})
             (site / "tiles" / f'{project["slug"]}.svg').write_text(R.logo_svg(project["mark"], ppal, 44), encoding="utf-8")
+            slug = project["slug"]
+            folder = site / "cases" / slug
+            folder.mkdir(parents=True)
+            study = C.content(project, cases[slug], group, project_pages(project), project_repo(project),
+                              STATUS[project["status"]], SITE_ROOT, hub.get("verified", ""), CSP)
+            (folder / "index.html").write_text(study, encoding="utf-8")
+            urls.append(HUB_URL + "cases/" + slug + "/")
             page_url = project_pages(project)["en"]
             if page_url.startswith("/"):  # a sitemap lists only pages on this site
                 urls.append(SITE_ROOT + page_url)

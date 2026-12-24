@@ -2,7 +2,9 @@
 
 [English](README.md) · **繁體中文**
 
-收錄 Ted Huang 的 23 個原創公開專案，整理目前範圍、進度和入口；最近核對日期為 2026 年 10 月 23 日。
+共 29 篇雙語案例，包含 28 個公開專案和一個 FreeTWAI 協作案例。最後核對日期為 2026 年 12 月 24 日。
+
+每篇案例的問題、設計取捨、成果與限制存放於 `kit/cases.json`。六個精選專案的任務流程、技術流程和來源見 `kit/workflows.json`。
 
 **網站：** https://ted-h-com.github.io/?lang=zh-TW · **個人鏡像：** https://teddashh.github.io/?lang=zh-TW
 

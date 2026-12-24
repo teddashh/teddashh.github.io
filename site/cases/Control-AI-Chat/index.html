@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-title-en="Control AI Chat · Ted Huang" data-title-zh="Control AI Chat · Ted Huang"
+ data-desc-en="Administrators assign models by group and set spending limits. The chat service checks prompts and replies against policy and records decisions for auditors." data-desc-zh="管理員依群組開放模型並設定預算。系統按政策檢查提問與回答，記錄每次處理結果，供稽核人員查閱。">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Control AI Chat · Ted Huang</title>
+<meta name="description" content="Administrators assign models by group and set spending limits. The chat service checks prompts and replies against policy and records decisions for auditors.">
+<link rel="canonical" href="https://teddashh.github.io/cases/Control-AI-Chat/">
+<link rel="alternate" hreflang="en" href="https://teddashh.github.io/cases/Control-AI-Chat/?lang=en">
+<link rel="alternate" hreflang="zh-Hant" href="https://teddashh.github.io/cases/Control-AI-Chat/?lang=zh-TW">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<script src="/lang.js"></script><script src="/app.js" defer></script>
+</head>
+<body class="study">
+<header class="site-header"><div class="header-inner">
+<a href="/" class="brand"><img src="/logo.svg" width="36" height="36" alt="">Ted Huang</a>
+<div class="language-switch" role="group" aria-label="Language / 語言"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="zh" aria-pressed="false">繁中</button></div>
+</div></header>
+<main>
+<nav><a class="lang-en" href="/?lang=en#p-control-ai-chat">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-control-ai-chat">← 專案目錄</a></nav>
+<article>
+<header><img src="/tiles/Control-AI-Chat.svg" width="54" height="54" alt="">
+<div class="byline"><span class="lang-en">Applied AI</span><span class="lang-zh" lang="zh-Hant">AI 應用</span> · <span class="lang-en">Active</span><span class="lang-zh" lang="zh-Hant">持續開發</span></div>
+<h1 class="lang-en">Control AI Chat</h1><h1 class="lang-zh" lang="zh-Hant">Control AI Chat</h1><p class="lang-en">Administrators assign models by group and set spending limits. The chat service checks prompts and replies against policy and records decisions for auditors.</p><p class="lang-zh" lang="zh-Hant">管理員依群組開放模型並設定預算。系統按政策檢查提問與回答，記錄每次處理結果，供稽核人員查閱。</p>
+<div class="button-row"><a class="lang-en button button-primary" href="https://ted-h-com.github.io/Control-AI-Chat/?lang=en">Project site</a><a class="lang-zh button button-primary" lang="zh-Hant" href="https://ted-h-com.github.io/Control-AI-Chat/?lang=zh-TW">專案網站</a><a class="button button-secondary" href="https://github.com/TED-H-com/Control-AI-Chat">GitHub ↗</a></div></header>
+<section><h2><span class="lang-en">The problem</span><span class="lang-zh" lang="zh-Hant">問題</span></h2><p class="lang-en">Two teams may use different models and budgets. An auditor needs to reconstruct why a message went through and what that request cost.</p><p class="lang-zh" lang="zh-Hant">不同團隊可用的模型與預算各異。稽核人員需要查明某次提問為何獲准送出，以及實際花費。</p></section><section><h2><span class="lang-en">Design decision</span><span class="lang-zh" lang="zh-Hant">設計取捨</span></h2><p class="lang-en">I linked model permissions to groups and reserved an estimated cost before each provider call. The service checks incoming and outgoing text against policy, then records usage and the policy decision.</p><p class="lang-zh" lang="zh-Hant">我依群組設定模型權限，在每次呼叫服務前預留費用。系統按政策檢查輸入與輸出，記錄實際用量與處理決定。</p></section><figure class="scenario">
+    <h2 class="lang-en">What happens to an allowed chat request?</h2><h2 class="lang-zh" lang="zh-Hant">一則允許送出的訊息會經過哪些檢查？</h2>
+    <ol class="chain"><li><span class="lang-en">Check the question</span><span class="lang-zh" lang="zh-Hant">檢查提問</span></li><li><span class="lang-en">Reserve budget</span><span class="lang-zh" lang="zh-Hant">預留額度</span></li><li><span class="lang-en">Ask the provider</span><span class="lang-zh" lang="zh-Hant">向模型服務商提問</span></li><li><span class="lang-en">Check the reply</span><span class="lang-zh" lang="zh-Hant">檢查回覆</span></li><li><span class="lang-en">Show the reply</span><span class="lang-zh" lang="zh-Hant">顯示回覆</span></li></ol>
+    <figcaption><span class="lang-en">This path covers browser chat when both checks allow delivery. Policy can block a message or require approval. The provider receives the allowed input.</span><span class="lang-zh" lang="zh-Hant">圖示為瀏覽器聊天且兩次檢查均放行的路徑。政策可阻擋訊息或要求核准。服務商會收到放行的內容。</span></figcaption>
+    <details><summary><span class="lang-en">Technical steps and source</span><span class="lang-zh" lang="zh-Hant">技術流程與出處</span></summary>
+    <ol class="chain"><li><span class="lang-en">Browser</span><span class="lang-zh" lang="zh-Hant">瀏覽器</span></li><li><span class="lang-en">Pre-flight gate</span><span class="lang-zh" lang="zh-Hant">送出前檢查</span></li><li><span class="lang-en">Budget reservation</span><span class="lang-zh" lang="zh-Hant">預留預算</span></li><li><span class="lang-en">Provider API</span><span class="lang-zh" lang="zh-Hant">服務商 API</span></li><li><span class="lang-en">Post-flight gate</span><span class="lang-zh" lang="zh-Hant">收到回覆後檢查</span></li><li><span class="lang-en">User</span><span class="lang-zh" lang="zh-Hant">使用者</span></li></ol><a class="evidence" href="https://github.com/TED-H-com/Control-AI-Chat/blob/d9ad55300e24076f28ad59a5f3840eeb59a06cb3/README.md#L19-L37"><span class="lang-en">Workflow source</span><span class="lang-zh" lang="zh-Hant">流程依據</span> ↗</a></details>
+    </figure><section><h2><span class="lang-en">What works today</span><span class="lang-zh" lang="zh-Hant">實作成果</span></h2><p class="lang-en">Closing the browser mid-answer still leaves a cost record. Owners and compliance reviewers can export the audit trail and reconcile charges that exceeded the initial reservation.</p><p class="lang-zh" lang="zh-Hant">即使用戶在回答途中關閉瀏覽器，系統仍會結算費用。工作區負責人與合規審查人員可匯出稽核紀錄，核對超出預留金額的項目。</p></section><section><h2><span class="lang-en">Scope and limits</span><span class="lang-zh" lang="zh-Hant">適用範圍與限制</span></h2><p class="lang-en">The organization hosts the service and contracts with the model provider. The provider receives the approved content. The audit log has no external reference for independent verification.</p><p class="lang-zh" lang="zh-Hant">組織自架服務並自行申請模型服務。模型供應商會收到通過政策檢查的內容。系統將稽核紀錄保存在同一個資料庫，預設沒有獨立的外部驗證依據。</p></section>
+<footer><strong><span class="lang-en">Technology</span><span class="lang-zh" lang="zh-Hant">技術</span></strong><p>TypeScript · Hono · React · SQLite · Docker</p>
+<small><span class="lang-en">Reviewed</span><span class="lang-zh" lang="zh-Hant">資料校對</span> 2026-12-24 · TED-H-com/Control-AI-Chat</small></footer>
+</article>
+<nav><a class="lang-en" href="/?lang=en#p-control-ai-chat">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-control-ai-chat">← 專案目錄</a><a class="lang-en" href="/cases/AI-Sister/?lang=en">Next · AI-Sister →</a><a class="lang-zh" lang="zh-Hant" href="/cases/AI-Sister/?lang=zh-TW">下一篇 · AI-Sister →</a></nav>
+</main></body></html>

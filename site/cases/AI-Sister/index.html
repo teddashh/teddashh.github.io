@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-title-en="AI-Sister · Ted Huang" data-title-zh="AI-Sister · Ted Huang"
+ data-desc-en="Find an earlier screen by searching text recognized on your computer. In this alpha, a selected AI tool can receive matching text with your permission and cite the source." data-desc-zh="用本機辨識的文字找回先前的畫面。這個測試版在取得同意後，才會把相關文字交給你選的 AI 工具，讓回答附上出處。">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AI-Sister · Ted Huang</title>
+<meta name="description" content="Find an earlier screen by searching text recognized on your computer. In this alpha, a selected AI tool can receive matching text with your permission and cite the source.">
+<link rel="canonical" href="https://teddashh.github.io/cases/AI-Sister/">
+<link rel="alternate" hreflang="en" href="https://teddashh.github.io/cases/AI-Sister/?lang=en">
+<link rel="alternate" hreflang="zh-Hant" href="https://teddashh.github.io/cases/AI-Sister/?lang=zh-TW">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<script src="/lang.js"></script><script src="/app.js" defer></script>
+</head>
+<body class="study">
+<header class="site-header"><div class="header-inner">
+<a href="/" class="brand"><img src="/logo.svg" width="36" height="36" alt="">Ted Huang</a>
+<div class="language-switch" role="group" aria-label="Language / 語言"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="zh" aria-pressed="false">繁中</button></div>
+</div></header>
+<main>
+<nav><a class="lang-en" href="/?lang=en#p-ai-sister">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-ai-sister">← 專案目錄</a></nav>
+<article>
+<header><img src="/tiles/AI-Sister.svg" width="54" height="54" alt="">
+<div class="byline"><span class="lang-en">Applied AI</span><span class="lang-zh" lang="zh-Hant">AI 應用</span> · <span class="lang-en">Early stage</span><span class="lang-zh" lang="zh-Hant">早期階段</span></div>
+<h1 class="lang-en">AI-Sister</h1><h1 class="lang-zh" lang="zh-Hant">AI-Sister</h1><p class="lang-en">Find an earlier screen by searching text recognized on your computer. In this alpha, a selected AI tool can receive matching text with your permission and cite the source.</p><p class="lang-zh" lang="zh-Hant">用本機辨識的文字找回先前的畫面。這個測試版在取得同意後，才會把相關文字交給你選的 AI 工具，讓回答附上出處。</p>
+<div class="button-row"><a class="lang-en button button-primary" href="https://ted-h-com.github.io/AI-Sister/en/">Project site</a><a class="lang-zh button button-primary" lang="zh-Hant" href="https://ted-h-com.github.io/AI-Sister/">專案網站</a><a class="button button-secondary" href="https://github.com/TED-H-com/AI-Sister">GitHub ↗</a></div></header>
+<section><h2><span class="lang-en">The problem</span><span class="lang-zh" lang="zh-Hant">問題</span></h2><p class="lang-en">You remember seeing a decision on screen but have forgotten which application or conversation it came from. A generated summary is difficult to check without the original passage.</p><p class="lang-zh" lang="zh-Hant">你記得曾在畫面上看過一項決定，卻想不起是哪個程式或哪段對話。沒有原文，就很難核對 AI 整理的摘要。</p></section><section><h2><span class="lang-en">Design decision</span><span class="lang-zh" lang="zh-Hant">設計取捨</span></h2><p class="lang-en">I kept screen capture, optical character recognition, and retrieval on the computer. With consent, the selected command-line assistant plans searches and receives matching text and references.</p><p class="lang-zh" lang="zh-Hant">我把畫面擷取、文字辨識與檢索留在本機。取得同意後，使用者指定的命令列助理才會規劃查詢，並接收相關文字與出處。</p></section><figure class="scenario">
+    <h2 class="lang-en">How can I check an answer against my work?</h2><h2 class="lang-zh" lang="zh-Hant">如何回頭核對回答的出處？</h2>
+    <ol class="chain"><li><span class="lang-en">Ask a question</span><span class="lang-zh" lang="zh-Hant">提出問題</span></li><li><span class="lang-en">Search local records</span><span class="lang-zh" lang="zh-Hant">搜尋本機紀錄</span></li><li><span class="lang-en">Answer with sources</span><span class="lang-zh" lang="zh-Hant">附上回答出處</span></li><li><span class="lang-en">Open the evidence</span><span class="lang-zh" lang="zh-Hant">開啟原始紀錄</span></li></ol>
+    <figcaption><span class="lang-en">This example assumes consent and a search hit. The selected CLI receives matching text and sources. A citation lets you check the claim, but cannot establish its accuracy.</span><span class="lang-zh" lang="zh-Hant">此例已取得同意且查到紀錄。選用的 CLI 會收到符合的文字和出處。引用方便核對，答案正確與否仍需判斷。</span></figcaption>
+    <details><summary><span class="lang-en">Technical steps and source</span><span class="lang-zh" lang="zh-Hant">技術流程與出處</span></summary>
+    <ol class="chain"><li><span class="lang-en">Opted-in CLI</span><span class="lang-zh" lang="zh-Hant">已同意的 CLI</span></li><li><span class="lang-en">Plan queries</span><span class="lang-zh" lang="zh-Hant">規劃查詢</span></li><li><span class="lang-en">Local retrieval</span><span class="lang-zh" lang="zh-Hant">本機檢索</span></li><li><span class="lang-en">Text and sources to CLI</span><span class="lang-zh" lang="zh-Hant">送出文字與出處</span></li><li><span class="lang-en">Cited answer</span><span class="lang-zh" lang="zh-Hant">逐句標示出處</span></li></ol><a class="evidence" href="https://github.com/TED-H-com/AI-Sister/blob/a7a601668c7052a584091b210b350206f77f9bdf/README.md#L24-L32"><span class="lang-en">Workflow source</span><span class="lang-zh" lang="zh-Hant">流程依據</span> ↗</a></details>
+    </figure><section><h2><span class="lang-en">What works today</span><span class="lang-zh" lang="zh-Hant">實作成果</span></h2><p class="lang-en">AI-Sister runs up to three local searches for a text question. Readers can open the records cited by individual sentences to see what was actually on screen.</p><p class="lang-zh" lang="zh-Hant">每個文字問題最多執行三次本機查詢。讀者可以點開各句引用的紀錄，核對當時畫面上的內容。</p></section><section><h2><span class="lang-en">Scope and limits</span><span class="lang-zh" lang="zh-Hant">適用範圍與限制</span></h2><p class="lang-en">This is an alpha release. The selected assistant can process text outside the computer. Optional Azure speech synthesis requires separate consent to transmit the answer text.</p><p class="lang-zh" lang="zh-Hant">目前為 Alpha 測試版。選用的助理可能在本機以外處理文字。若另行啟用 Azure 語音合成，需另外同意傳送回答文字。</p></section>
+<footer><strong><span class="lang-en">Technology</span><span class="lang-zh" lang="zh-Hant">技術</span></strong><p>Tauri 2 · Rust · SQLite · Local OCR</p>
+<small><span class="lang-en">Reviewed</span><span class="lang-zh" lang="zh-Hant">資料校對</span> 2026-12-24 · TED-H-com/AI-Sister</small></footer>
+</article>
+<nav><a class="lang-en" href="/?lang=en#p-ai-sister">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-ai-sister">← 專案目錄</a><a class="lang-en" href="/cases/multi-ai-chat-desktop/?lang=en">Next · Multi-AI Chat Desktop →</a><a class="lang-zh" lang="zh-Hant" href="/cases/multi-ai-chat-desktop/?lang=zh-TW">下一篇 · Multi-AI Chat Desktop →</a></nav>
+</main></body></html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-title-en="Multi-AI Chat · Ted Huang" data-title-zh="Multi-AI Chat · Ted Huang"
+ data-desc-en="A Chrome side panel coordinates four signed-in AI tabs. It saves progress so a browser extension restart can resume the discussion." data-desc-zh="透過 Chrome 側邊面板協調四個已登入的 AI 分頁。擴充功能會儲存進度，重新啟動後可以接續討論。">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Multi-AI Chat · Ted Huang</title>
+<meta name="description" content="A Chrome side panel coordinates four signed-in AI tabs. It saves progress so a browser extension restart can resume the discussion.">
+<link rel="canonical" href="https://teddashh.github.io/cases/multi-ai-chat/">
+<link rel="alternate" hreflang="en" href="https://teddashh.github.io/cases/multi-ai-chat/?lang=en">
+<link rel="alternate" hreflang="zh-Hant" href="https://teddashh.github.io/cases/multi-ai-chat/?lang=zh-TW">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<script src="/lang.js"></script><script src="/app.js" defer></script>
+</head>
+<body class="study">
+<header class="site-header"><div class="header-inner">
+<a href="/" class="brand"><img src="/logo.svg" width="36" height="36" alt="">Ted Huang</a>
+<div class="language-switch" role="group" aria-label="Language / 語言"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="zh" aria-pressed="false">繁中</button></div>
+</div></header>
+<main>
+<nav><a class="lang-en" href="/?lang=en#p-multi-ai-chat">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-multi-ai-chat">← 專案目錄</a></nav>
+<article>
+<header><img src="/tiles/multi-ai-chat.svg" width="54" height="54" alt="">
+<div class="byline"><span class="lang-en">Applied AI</span><span class="lang-zh" lang="zh-Hant">AI 應用</span> · <span class="lang-en">Active</span><span class="lang-zh" lang="zh-Hant">持續開發</span></div>
+<h1 class="lang-en">Multi-AI Chat</h1><h1 class="lang-zh" lang="zh-Hant">Multi-AI Chat</h1><p class="lang-en">A Chrome side panel coordinates four signed-in AI tabs. It saves progress so a browser extension restart can resume the discussion.</p><p class="lang-zh" lang="zh-Hant">透過 Chrome 側邊面板協調四個已登入的 AI 分頁。擴充功能會儲存進度，重新啟動後可以接續討論。</p>
+<div class="button-row"><a class="lang-en button button-primary" href="https://ted-h-com.github.io/multi-ai-chat/?lang=en">Project site</a><a class="lang-zh button button-primary" lang="zh-Hant" href="https://ted-h-com.github.io/multi-ai-chat/?lang=zh-TW">專案網站</a><a class="button button-secondary" href="https://github.com/TED-H-com/multi-ai-chat">GitHub ↗</a></div></header>
+<section><h2><span class="lang-en">The problem</span><span class="lang-zh" lang="zh-Hant">問題</span></h2><p class="lang-en">Moving a question and earlier replies between browser tabs creates an easy way to lose a turn or send it twice.</p><p class="lang-zh" lang="zh-Hant">在分頁間來回搬動提問與回答，容易漏掉一輪討論，或把同一段話送出兩次。</p></section><section><h2><span class="lang-en">Design decision</span><span class="lang-zh" lang="zh-Hant">設計取捨</span></h2><p class="lang-en">I coordinated the tabs through a Chrome side panel and saved each turn’s progress. Recovery preserves the attempt count across service worker restarts.</p><p class="lang-zh" lang="zh-Hant">我從 Chrome 側邊面板協調各分頁，逐輪儲存進度。背景服務重新啟動後仍保留原本的嘗試次數。</p></section><section><h2><span class="lang-en">What works today</span><span class="lang-zh" lang="zh-Hant">實作成果</span></h2><p class="lang-en">The panel can resume an interrupted run with a maximum of two attempts per turn, including the first send. Users can stop the discussion at any time.</p><p class="lang-zh" lang="zh-Hant">討論中斷後可接續執行。每輪連同首次送出最多嘗試兩次，使用者也能隨時停止。</p></section><section><h2><span class="lang-en">Scope and limits</span><span class="lang-zh" lang="zh-Hant">適用範圍與限制</span></h2><p class="lang-en">Keep the panel open for sequential workflows. A follow-up may share earlier answers with newly selected services, so check recipients before sending.</p><p class="lang-zh" lang="zh-Hant">依序執行時需保持側邊面板開啟。追問可能把先前回答送給新選的服務，送出前應確認接收對象。</p></section>
+<footer><strong><span class="lang-en">Technology</span><span class="lang-zh" lang="zh-Hant">技術</span></strong><p>Chrome MV3 · React · TypeScript</p>
+<small><span class="lang-en">Reviewed</span><span class="lang-zh" lang="zh-Hant">資料校對</span> 2026-12-24 · TED-H-com/multi-ai-chat</small></footer>
+</article>
+<nav><a class="lang-en" href="/?lang=en#p-multi-ai-chat">← Project directory</a><a class="lang-zh" lang="zh-Hant" href="/?lang=zh-TW#p-multi-ai-chat">← 專案目錄</a><a class="lang-en" href="/cases/multi-ai-terminal/?lang=en">Next · Multi-AI Terminal →</a><a class="lang-zh" lang="zh-Hant" href="/cases/multi-ai-terminal/?lang=zh-TW">下一篇 · Multi-AI Terminal →</a></nav>
+</main></body></html>
