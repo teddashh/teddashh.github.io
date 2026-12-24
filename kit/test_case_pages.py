@@ -26,6 +26,11 @@ class CasePageTests(unittest.TestCase):
                 self.assertIn(f'https://{owner}.github.io/experience/', sitemap)
                 self.assertIn(f'href="https://{owner}.github.io/experience/"', career)
                 self.assertEqual(5, career.count('<article id="'))
+                for anchor in ('domo', 'nav', 'salesforce', 'eums', 'plant', 'warehouse', 'collaboration'):
+                    self.assertEqual(1, career.count(f'<section id="{anchor}">'))
+                    self.assertIn(f'href="#{anchor}"', career)
+                self.assertIn('組織發展與資訊技術主管', career)
+                self.assertIn('Director of Organizational Development', career)
                 for lang, code in (('en', 'en'), ('zh-TW', 'zh')):
                     self.assertIn('href="/experience/?lang=' + lang + '"', index)
                     self.assertEqual(3, index.count(f'class="lang-{code} pick"'))

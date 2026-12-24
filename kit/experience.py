@@ -19,6 +19,7 @@ def career(origin, csp, projects):
         number = f"{i:02d}"
         toc.append(f'<a href="#{anchor}">{number} · {R.bi(part["title"])}</a>')
         items = []
+        cases = []
         for entry in part["items"]:
             links = []
             for slug in entry["links"]:
@@ -26,10 +27,16 @@ def career(origin, csp, projects):
                 links.append(R.anchor({"href": route(slug), "label": {
                     "en": project["name"] + " case study →",
                     "zh": project.get("name_zh", project["name"]) + " 專案案例 →"}}))
-            items.append(f'<section>{R.bi(entry["title"], "h3")}{R.bi(entry["body"], "p")}{"".join(links)}</section>')
+            key = R.attr(entry["id"])
+            period = R.bi(entry.get("period"), "div", "byline")
+            detail = R.bi(entry.get("detail"), "p", "detail")
+            if period:
+                cases.append(f'<a href="#{key}">{R.bi(entry["title"])}</a>')
+            items.append(f'<section id="{key}">{period}{R.bi(entry["title"], "h3")}{R.bi(entry["body"], "p")}{detail}{"".join(links)}</section>')
+        case_links = '<nav class="project-contents">' + "".join(cases) + "</nav>" if cases else ""
         chapters.append(f"""<article id="{anchor}">
         <header><div class="section-kicker">{number} &nbsp; {R.bi(part["era"])}</div>
-        {R.bi(part["title"], "h2")}{R.bi(part["role"], "p", "role")}</header>
+        {R.bi(part["title"], "h2")}{R.bi(part["role"], "p", "role")}{case_links}</header>
         <div>{''.join(items)}</div></article>""")
     reading = "".join(R.anchor(item) for item in d["reading"])
     return f"""<!doctype html>
