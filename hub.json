@@ -427,8 +427,8 @@
           "status": "active",
           "release": "latest",
           "line": {
-            "en": "A desktop security workbench that combines scanner evidence into actionable reports. v0.8.0 opens faster and shows one final outcome per scan; Windows, macOS and Linux installers are available.",
-            "zh": "把多種掃描工具的證據整理成可採取行動報告的桌面資安工作台。v0.8.0 開啟更快，每次掃描只顯示一個最終結果，提供 Windows、macOS 與 Linux 安裝檔。"
+            "en": "A desktop security workbench that combines scanner evidence into actionable reports. v0.8.1 makes cancelling on Windows more reliable and clearly marks Preview features; Windows, macOS and Linux installers are available.",
+            "zh": "把多種掃描工具的證據整理成可採取行動報告的桌面資安工作台。v0.8.1 讓 Windows 上的取消更可靠，並清楚標示預覽功能，提供 Windows、macOS 與 Linux 安裝檔。"
           },
           "stack": "Rust · Tauri · React"
         },
